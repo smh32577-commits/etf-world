@@ -1,29 +1,22 @@
-"""조회 상위 ETF 출처가 Actions에서 열리는지 시험 (임시)."""
-import json, urllib.request, ssl
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36",
-      "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8"}
-URLS = [
-  "https://finance.naver.com/sise/lastsearch2.naver",
-  "https://m.stock.naver.com/api/stocks/searchTop/all?page=1&pageSize=50",
-  "https://m.stock.naver.com/api/stocks/searchTop/ETF?page=1&pageSize=50",
-  "https://m.stock.naver.com/front-api/etf/searchTop?page=1&pageSize=30",
-  "https://m.stock.naver.com/api/home/searchTop",
-  "https://stock.naver.com/api/domestic/market/searchTop?pageSize=50",
-  "https://query1.finance.yahoo.com/v1/finance/trending/US?count=50",
-  "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=top_etfs_us&count=25",
-  "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=most_actives_etfs&count=25",
-  "https://query2.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=top_etfs&count=25",
-  "https://www.investing.com/etfs/usa-etfs",
-  "https://www.investing.com/etfs/major-etfs",
-  "https://kr.investing.com/etfs/usa-etfs",
-  "https://kr.investing.com/etfs/south-korea-etfs",
-]
-for u in URLS:
+import json, urllib.request, collections
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130.0 Safari/537.36"}
+def get(u):
+    return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20).read())
+for ps in (100,):
     try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20)
-        b = r.read()
-        enc = "cp949" if "finance.naver.com" in u else "utf-8"
-        t = b.decode(enc, "replace")
-        print(f"OK {r.status} {len(b)}B {u}\n   {t[:600]!r}\n", flush=True)
-    except Exception as e:
-        print(f"ERR {u} -> {e}\n", flush=True)
+        d = get(f"https://m.stock.naver.com/api/stocks/searchTop/all?page=1&pageSize={ps}")
+        s = d["stocks"]; print("naver n", len(s), collections.Counter(x.get("stockEndType") for x in s))
+        print("keys", list(s[0].keys()))
+        for x in s:
+            if x.get("stockEndType") == "etf": print(" ETF", x["itemCode"], x["stockName"], x["closePrice"], x["fluctuationsRatio"])
+    except Exception as e: print("naver err", e)
+for cat in ("KOSPI","KOSDAQ","ETF","etf"):
+    try:
+        d = get(f"https://m.stock.naver.com/api/stocks/searchTop/{cat}?page=1&pageSize=20"); print("cat", cat, len(d.get("stocks",[])))
+    except Exception as e: print("cat", cat, e)
+for u in ["https://m.stock.naver.com/api/stocks/searchTop/all?page=2&pageSize=100",
+          "https://query2.finance.yahoo.com/v1/finance/search?q=SOXL&quotesCount=1&newsCount=0",
+          "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=1d&interval=1d"]:
+    try:
+        d = get(u); print("OK", u, json.dumps(d)[:500])
+    except Exception as e: print("ERR", u, e)
