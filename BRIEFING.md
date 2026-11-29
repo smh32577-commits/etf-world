@@ -28,7 +28,8 @@ API 키 없이 Claude Code 세션(또는 예약 실행)이 직접 뉴스를 찾�
    - `codes`에는 순위에 오른 ETF 코드를 모두 넣는다 (홈에서 해당 ETF 옆에 이유가 표시됨)
 
 ## 이번 주 추천 ETF (site/briefs/picks.json)
-매주 첫 영업일 오전 10시(KST)에 새로 고른다. 그 주 중간에 파일이 없거나 week 가 이번 주가 아니면 그날 10시 회차에서 만든다.
+매주 첫 영업일 오전 10시(KST)에 새로 고른다. 그 주 중간이라도 picks.json 이 없거나 generatedAt 이 이번 주(월~일, KST)가 아니면 그날 10시 회차에서 만든다.
+- **매주 다른 종목**: `site/briefs/picks_history.json` 의 최근 4주(weeks 앞 4개) 안에 나온 코드는 한국·미국 모두 후보에서 뺀다. 새로 고르면 weeks 맨 앞에 `{week: 그 주 월요일 YYYY-MM-DD, generatedAt, picks:[{market, code}]}` 를 넣는다(같은 week 면 교체, 최근 26주만 유지). 지난주와 같은 코드가 나오면 잘못된 것이다
 - 한국 1개: universe.json 의 tab 1·2(국내 시장지수·업종/테마) 주식형
 - 미국 1개: live.json rank.us 대상과 같은 기준(미국 상장 종목 비중 50% 이상이거나 이름에 '미국')
 - 공통 제외: 레버리지·인버스·합성·선물형, 금리·채권형, 시가총액(live.json etfs[].mc, 억) 1,000억 미만, 오늘 거래대금이 너무 적은 ETF

@@ -9,6 +9,7 @@ pipeline/            Python 표준 라이브러리만 사용 (pip 설치 없음)
   common.py          HTTP·KST·JSON 저장, ETF 테마 분류(이름 키워드)
   daily.py           하루 1번: ETF 목록·구성종목·기본정보·1년 차트, 1주/1개월 수익률, 종목→ETF 역검색 (약 2분)
   live.py            10분마다: ETF 시세, 미국 구성종목 시세, 환율 → 추정 iNAV, 순위, 등락 이유, 테마, 트렌드 (약 6초)
+  popular.py         평일 10:10·15:10 이후 첫 회차: 조회 상위 ETF(네이버 조회 상위 중 ETF, 야후 트렌딩 ETF) → data/popular.json. 인베스팅닷컴은 403 차단
   news.py            10분마다: 증권 뉴스 RSS(한국경제·서울경제) 헤드라인 → data/news.json. 제목·링크만, 본문 저장 안 함
   brief_targets.py   브리핑 대상 ETF 선정 + 재료(JSON 출력)
 site/                빌드 없는 정적 SPA (index.html, app.js, styles.css)

@@ -4,7 +4,7 @@
 
   const $app = document.getElementById("app");
   const cache = {};
-  const state = { hotDir: "up", homeHot: "up", today: "gainers", trendKey: "w1", usKey: "d10", krTab: "best", find: { q: "", tag: "전체", sort: "am", limit: 40 }, chartRange: "3M", holdAll: false, newsTag: "전체", newsAll: false, pickRange: "3M", pickOpen: false };
+  const state = { hotDir: "up", homeHot: "up", today: "gainers", trendKey: "w1", usKey: "d10", krTab: "best", find: { q: "", tag: "전체", sort: "am", limit: 40 }, chartRange: "3M", holdAll: false, newsTag: "전체", newsAll: false, pickRange: "3M", star: null };
 
   // ── 데이터 ─────────────────────────────────────────────
   async function getJSON(path, { fresh = false } = {}) {
@@ -28,6 +28,7 @@
   const getTrends = () => getBriefFile("trends");
   const getPicks = () => getBriefFile("picks");
   const getNews = () => getJSON("news.json").catch(() => null);
+  const getPopular = () => getJSON("popular.json").catch(() => null);
 
   // 새 배포 감지: 브라우저가 예전 index.html·app.js를 붙잡고 있으면 새 버전 주소로 다시 연다
   const MY_V = (document.querySelector('script[src*="app.js"]')?.src.match(/[?&]v=([^&#]+)/) || [])[1];
@@ -250,20 +251,42 @@
 
   // ── 이번 주 추천 ETF (briefs/picks.json, 매주 월요일 오전 10시 선정) ──────────
   const PICK_COLORS = ["var(--up)", "var(--accent)"];
-  function pickCardShell(pk, U) {
+  const STAR = `<svg class="pstar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>`;
+  // 맨 위 노란 별 버튼 두 개: 누른 것 하나만 아래에 펼친다
+  function starBlock(pk, pop, U) {
     const picks = (pk?.picks || []).filter(p => U[p.code]);
-    if (!picks.length) return "";
-    const open = state.pickOpen;
-    const btn = `<button class="pick-cta ${open ? "on" : ""}" data-act="pickToggle" aria-expanded="${open}" aria-label="이번 주 미국·국내 ETF 수익률 비교">
-        <svg class="pstar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
-        <span class="pcta-t"><b>이번 주 미국·국내 ETF 수익률 비교!</b><small>${open ? "눌러서 접기" : picks.map(p => `${esc(p.market)} ${esc(U[p.code].n)}`).join(" vs ")}</small></span>
-        <svg viewBox="0 0 24 24" width="18" height="18" style="flex:none;transform:rotate(${open ? 180 : 0}deg)"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
-    return `<div id="picks">${btn}
-      ${open ? `<section class="card pick-card">
+    const btn = (key, title, sub) => `<button class="pick-cta ${state.star === key ? "on" : ""}" data-act="star" data-v="${key}" aria-expanded="${state.star === key}">
+        ${STAR}<span class="pcta-t"><b>${title}</b><small>${state.star === key ? "눌러서 접기" : sub}</small></span></button>`;
+    const popSub = pop?.at ? `${hhmm(pop.at)} 기준 · 네이버 · 야후` : "평일 10:10 · 15:10 갱신";
+    let panel = "";
+    if (state.star === "picks" && picks.length) panel = `<section class="card pick-card">
         <div class="pick-bar"><div><div class="card-title">이번 주 추천 ETF</div><div class="card-sub">${esc(pk.week || "")} 선정 · AI 선정, 투자 권유 아님</div></div>
           ${seg("pickRange", [["1M", "1개월"], ["3M", "3개월"], ["6M", "6개월"], ["1Y", "1년"]], state.pickRange)}</div>
-        <div id="pickBody">${skeleton(3)}</div></section>` : ""}
-    </div>`;
+        <div id="pickBody">${skeleton(3)}</div></section>`;
+    if (state.star === "pop") panel = popPanel(pop, U);
+    return `<div id="stars"><div class="stars">
+        ${picks.length ? btn("picks", "이번 주 미국·국내 ETF 수익률 비교!", picks.map(p => esc(p.market)).join(" vs ") + " 1개씩") : ""}
+        ${btn("pop", "조회 상위 ETF", popSub)}
+      </div>${panel}</div>`;
+  }
+  function popPanel(pop, U) {
+    if (!pop?.at) return `<section class="card pick-card"><div class="empty">조회 상위 ETF는 평일 10:10 이후 첫 갱신 때 처음 채워져요.</div></section>`;
+    const nv = (pop.naver || []).map((x, i) => `<a class="pop-row" href="${U[x.c] ? `#/etf/${x.c}` : `https://m.stock.naver.com/domestic/stock/${x.c}/total`}" ${U[x.c] ? "" : 'target="_blank" rel="noopener"'}>
+        <span class="pr">${i + 1}</span><span class="pn">${esc(x.n)}<small>${x.cat === "all" ? "전체" : x.cat === "KOSPI" ? "코스피" : "코스닥"} 조회 ${x.srank}위</small></span>
+        <span class="pv"><b class="${cls(x.ch)}">${pct(x.ch)}</b><small>${fmt(x.p)}원</small></span></a>`).join("");
+    const yh = (pop.yahoo || []).map((x, i) => `<a class="pop-row" href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener">
+        <span class="pr">${i + 1}</span><span class="pn"><b class="sym">${esc(x.s)}</b>${x.src === "active" ? ' <span class="tag">거래량</span>' : ""}<small>${esc(x.n || "")}</small></span>
+        <span class="pv"><b class="${cls(x.ch)}">${pct(x.ch)}</b><small>$${x.p != null ? x.p.toFixed(2) : "—"}</small></span></a>`).join("");
+    return `<section class="card pick-card">
+      <div class="pick-bar"><div><div class="card-title">조회 상위 ETF</div><div class="card-sub">${hhmm(pop.at)} 기준 · 평일 10:10 · 15:10 하루 두 번 갱신</div></div></div>
+      <div class="pop-grid">
+        <div class="pop-col"><div class="pop-h">네이버금융 <small>국내</small></div>${nv || `<div class="empty">조회 상위 100위 안에 ETF가 없어요.</div>`}</div>
+        <div class="pop-col"><div class="pop-h">야후파이낸스 <small>미국</small></div>${yh || `<div class="empty">데이터가 없어요.</div>`}</div>
+      </div>
+      <details class="tnote"><summary>기준 보기</summary><p class="note">네이버: 네이버증권 조회(검색) 상위 100위(전체·코스피·코스닥) 안에 든 ETF를 조회 순위 순으로 보여줘요. 등락률은 수집 시점 값이에요.
+        야후: 미국 트렌딩(많이 본) 종목 중 ETF예요. 5개가 안 되는 날은 그날 거래량 상위 ETF('거래량' 표시)로 채워요. 가격·등락률은 수집 시점의 최근 미국장 기준이에요.
+        인베스팅닷컴은 사이트가 자동 수집을 막고 있어(접속 차단) 넣지 못했어요.</p></details>
+    </section>`;
   }
   async function drawPicks() {
     const el = document.getElementById("pickBody");
@@ -424,7 +447,7 @@
   }
 
   async function home() {
-    const [{ live, U }, b, bIdx, tr, news, pk] = await Promise.all([base(), getBrief(), getBriefIndex(), getTrends(), getNews(), getPicks()]);
+    const [{ live, U }, b, bIdx, tr, news, pk, pop] = await Promise.all([base(), getBrief(), getBriefIndex(), getTrends(), getNews(), getPicks(), getPopular()]);
     state.news = news;
     state.trends = tr;
     const r = live.rank;
@@ -467,8 +490,12 @@
 
     const latestId = bIdx[0]?.id || "latest";
     const todayBriefs = bIdx.filter(x => x.date === (b?.generatedAt || "").slice(0, 10));
-    const briefCardC = b ? `<section class="card">
-      <div class="card-head"><div><div class="card-title">브리핑</div><div class="card-sub">${briefMeta(b)}</div></div>
+    const kstNow = new Date(Date.now() + 9 * 3600e3);
+    const todayK = kstNow.toISOString().slice(0, 10), hmK = kstNow.getUTCHours() * 100 + kstNow.getUTCMinutes();
+    const stale = b && (b.generatedAt || "").slice(0, 10) !== todayK && kstNow.getUTCDay() >= 1 && kstNow.getUTCDay() <= 5 && hmK >= 1030;
+    const briefCardC = b ? `<section class="card bcard">
+      <div class="card-head"><div><div class="card-title">브리핑</div><div class="card-sub">${briefMeta(b)}</div>
+        ${stale ? `<div class="bstale">오늘 10시 브리핑 갱신 전 · 마지막 ${esc((b.generatedAt || "").slice(5, 10).replace("-", "/"))}</div>` : ""}</div>
         <a class="more" href="#/brief">전체</a></div>
       ${todayBriefs.length > 1 ? `<div class="chips mini">${todayBriefs.slice().reverse().map(x =>
         `<button class="chip ${x.id === latestId ? "on" : ""}" data-go="#/brief?id=${x.id}">${esc(x.session)}</button>`).join("")}</div>` : ""}
@@ -480,7 +507,7 @@
     $app.innerHTML = `
       <div class="topline">${statusPill(live)}</div>
       <div class="ticker">${ticker}</div>
-      ${pickCardShell(pk, U)}
+      ${starBlock(pk, pop, U)}
 
       <section class="card market">
         <div class="card-sub">지금 시장</div>
@@ -495,8 +522,10 @@
         <div class="card-sub" style="margin-top:10px">테마별 시가총액 가중 평균 · 많이 움직인 테마 순 · 색이 진할수록 큰 변동</div>
       </section>
 
-      ${briefToday ? briefCardC : ""}
-      ${newsCard(news)}
+      <div class="duo duo-bn">
+        ${briefCardC}
+        ${newsCard(news)}
+      </div>
 
       <section class="card">
         <div class="card-head" style="margin-bottom:10px"><div class="card-title">순위</div>
@@ -530,7 +559,6 @@
         <div id="trendBody">${trendBody(live, tr, state.trendKey)}</div>
       </section>
 
-      ${briefToday ? "" : briefCardC}
       ${myCard}
       ${footer(live)}`;
   }
@@ -945,13 +973,13 @@
       return;
     }
     const act = t.dataset.act;
-    if (act === "pickToggle") {
-      state.pickOpen = !state.pickOpen;
-      Promise.all([getPicks(), base()]).then(([pk, { U }]) => {
-        const old = document.getElementById("picks");
+    if (act === "star") {
+      state.star = state.star === t.dataset.v ? null : t.dataset.v;
+      Promise.all([getPicks(), getPopular(), base()]).then(([pk, pop, { U }]) => {
+        const old = document.getElementById("stars");
         if (!old) return;
-        old.outerHTML = pickCardShell(pk, U);
-        if (state.pickOpen) drawPicks();
+        old.outerHTML = starBlock(pk, pop, U);
+        if (state.star === "picks") drawPicks();
       });
       return;
     }
