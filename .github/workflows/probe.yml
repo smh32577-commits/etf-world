@@ -5,4 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 ops/probe_popular.py
+      - run: mkdir -p site/data && cd pipeline && python3 -X utf8 popular.py --force && cat ../site/data/popular.json
