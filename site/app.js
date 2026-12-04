@@ -29,6 +29,7 @@
   const getPicks = () => getBriefFile("picks");
   const getNews = () => getJSON("news.json").catch(() => null);
   const getPopular = () => getJSON("popular.json").catch(() => null);
+  const getUpcoming = () => getBriefFile("upcoming");
 
   // 새 배포 감지: 브라우저가 예전 index.html·app.js를 붙잡고 있으면 새 버전 주소로 다시 연다
   const MY_V = (document.querySelector('script[src*="app.js"]')?.src.match(/[?&]v=([^&#]+)/) || [])[1];
@@ -252,8 +253,8 @@
   // ── 이번 주 추천 ETF (briefs/picks.json, 매주 월요일 오전 10시 선정) ──────────
   const PICK_COLORS = ["var(--up)", "var(--accent)"];
   const STAR = `<svg class="pstar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>`;
-  // 맨 위 노란 별 버튼 두 개: 누른 것 하나만 아래에 펼친다
-  function starBlock(pk, pop, U) {
+  // 맨 위 노란 별 버튼 세 개: 누른 것 하나만 아래에 펼친다
+  function starBlock(pk, pop, U, live, up) {
     const picks = (pk?.picks || []).filter(p => U[p.code]);
     const btn = (key, title, sub) => `<button class="pick-cta ${state.star === key ? "on" : ""}" data-act="star" data-v="${key}" aria-expanded="${state.star === key}">
         ${STAR}<span class="pcta-t"><b>${title}</b><small>${state.star === key ? "눌러서 접기" : sub}</small></span></button>`;
@@ -264,9 +265,11 @@
           ${seg("pickRange", [["1M", "1개월"], ["3M", "3개월"], ["6M", "6개월"], ["1Y", "1년"]], state.pickRange)}</div>
         <div id="pickBody">${skeleton(3)}</div></section>`;
     if (state.star === "pop") panel = popPanel(pop, U);
+    if (state.star === "new") panel = newPanel(pop, U, live, up);
     return `<div id="stars"><div class="stars">
         ${picks.length ? btn("picks", "이번 주 미국·국내 ETF 수익률 비교!", picks.map(p => esc(p.market)).join(" vs ") + " 1개씩") : ""}
         ${btn("pop", "조회 상위 ETF", popSub)}
+        ${btn("new", "신규 ETF 인기 순위", "국내 · 미국 · 출시 예정")}
       </div>${panel}</div>`;
   }
   function popPanel(pop, U) {
@@ -286,6 +289,47 @@
       <details class="tnote"><summary>기준 보기</summary><p class="note">네이버: 네이버증권 조회(검색) 상위 100위(전체·코스피·코스닥) 안에 든 ETF를 조회 순위 순으로 보여줘요. 등락률은 수집 시점 값이에요.
         야후: 미국 트렌딩(많이 본) 종목 중 ETF예요. 5개가 안 되는 날은 그날 거래량 상위 ETF('거래량' 표시)로 채워요. 가격·등락률은 수집 시점의 최근 미국장 기준이에요.
         인베스팅닷컴은 사이트가 자동 수집을 막고 있어(접속 차단) 넣지 못했어요.</p></details>
+    </section>`;
+  }
+  // ── 신규 ETF 인기 순위: 국내(최근 3개월 상장, 오늘 거래대금) · 미국(최근 출시, 직전 미국장 거래대금) · 출시 예정(AI 정리) ──
+  const NEW_DAYS = 92;
+  function krNewList(U, live, pop) {
+    if (!live) return [];
+    const since = new Date(Date.now() + 9 * 3600e3 - NEW_DAYS * 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+    const hot = new Set((pop?.naver || []).map(x => x.c));
+    return Object.values(U)
+      .filter(u => u.ls && u.ls >= since && u.tab !== 6 && !u.f.includes("lev") && !u.f.includes("inv"))
+      .map(u => ({ u, e: live.etfs[u.c] || {}, hot: hot.has(u.c) }))
+      .filter(x => x.e.am > 0)
+      .sort((a, b) => (b.hot - a.hot) || (b.e.am - a.e.am));
+  }
+  function newPanel(pop, U, live, up) {
+    const thisMonth = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 7).replace("-", "");
+    const isNew = ls => ls && ls.slice(0, 6) === thisMonth ? ' <span class="tag accent">이번 달</span>' : "";
+    const kr = krNewList(U, live, pop).slice(0, 10).map(({ u, e, hot }, i) => `<a class="pop-row" href="#/etf/${u.c}">
+        <span class="pr">${i + 1}</span><span class="pn">${esc(u.n)}${isNew(u.ls)}${hot ? ' <span class="tag">조회 상위</span>' : ""}<small>${ymd(u.ls)} 상장 · 거래대금 ${amEok(e.am)}</small></span>
+        <span class="pv"><b class="${cls(e.ch)}">${pct(e.ch)}</b><small>${fmt(e.p)}원</small></span></a>`).join("");
+    const trend = new Set((pop?.yahoo || []).map(x => x.s));
+    const usN = pop?.usNew || {};
+    const us = (usN.items || []).slice(0, 10).map((x, i) => `<a class="pop-row" href="https://finance.yahoo.com/quote/${encodeURIComponent(x.s)}" target="_blank" rel="noopener">
+        <span class="pr">${i + 1}</span><span class="pn"><b class="sym">${esc(x.s)}</b>${isNew(x.ls)}${trend.has(x.s) ? ' <span class="tag">조회 상위</span>' : ""}<small>${esc(x.n || "")}</small><small>${ymd(x.ls)} 출시 · 거래대금 $${x.dv >= 1 ? fmt(x.dv, 1) + "M" : fmt(x.dv * 1000) + "K"}</small></span>
+        <span class="pv"><b class="${cls(x.ch)}">${pct(x.ch)}</b><small>$${x.p != null ? x.p.toFixed(2) : "—"}</small></span></a>`).join("");
+    const items = (up?.items || []);
+    const upRows = items.map(x => `<div class="up-row">
+        <div class="up-d"><b>${esc(x.date || "")}</b><small>${esc(x.status || "")}</small></div>
+        <div class="up-b"><div class="up-n"><span class="tag ${x.market === "미국" ? "" : "accent"}">${esc(x.market)}</span> ${esc(x.name)}</div>
+          <div class="up-s">${esc(x.summary || "")}</div>
+          ${x.source ? `<a class="up-src" href="${esc(x.source.u)}" target="_blank" rel="noopener">${esc(x.source.t)}</a>` : ""}</div></div>`).join("");
+    return `<section class="card pick-card">
+      <div class="pick-bar"><div><div class="card-title">신규 ETF 인기 순위</div><div class="card-sub">새로 나온 ETF 중 많이 거래되고 많이 본 순서예요</div></div></div>
+      <div class="pop-grid">
+        <div class="pop-col"><div class="pop-h">국내 상장 <small>최근 3개월 · 오늘 거래대금</small></div>${kr || `<div class="empty">최근 3개월 안에 상장한 ETF가 없어요.</div>`}</div>
+        <div class="pop-col"><div class="pop-h">미국 상장 <small>최근 출시 · 직전 미국장 거래대금</small></div>${us || `<div class="empty">미국 신규 ETF는 평일 10:10 · 15:10 갱신 때 채워져요.</div>`}</div>
+      </div>
+      ${items.length ? `<div class="up-h">출시 예정 · 최근 출시 소식 <small>${up.generatedAt ? esc(up.generatedAt.slice(5, 10).replace("-", "/")) + " AI 정리 · 기사 기준" : ""}</small></div><div class="up-list">${upRows}</div>` : ""}
+      <details class="tnote"><summary>기준 보기</summary><p class="note">국내: 최근 3개월 안에 상장한 ETF를 오늘 거래대금 순으로 보여줘요. 네이버 조회 상위에 든 ETF는 '조회 상위'를 붙여 맨 앞에 둬요. 레버리지·인버스와 금리·채권형은 제외했어요.
+        미국: stockanalysis.com의 최근 출시 ETF(약 한 달, 100개)를 직전 미국장 거래대금(거래량 × 가격) 순으로 보여줘요. 야후 트렌딩에 든 ETF는 '조회 상위'를 붙여요. 레버리지·인버스는 제외했어요. ${usN.from ? ymd(usN.from) + " 이후 출시 " + fmt(usN.n) + "개 기준." : ""}
+        출시 예정: 운용사·거래소 발표 기사를 AI가 정리해요. 일정은 바뀔 수 있어요. 참고용이며 투자 권유가 아니에요.</p></details>
     </section>`;
   }
   async function drawPicks() {
@@ -447,7 +491,7 @@
   }
 
   async function home() {
-    const [{ live, U }, b, bIdx, tr, news, pk, pop] = await Promise.all([base(), getBrief(), getBriefIndex(), getTrends(), getNews(), getPicks(), getPopular()]);
+    const [{ live, U }, b, bIdx, tr, news, pk, pop, up] = await Promise.all([base(), getBrief(), getBriefIndex(), getTrends(), getNews(), getPicks(), getPopular(), getUpcoming()]);
     state.news = news;
     state.trends = tr;
     const r = live.rank;
@@ -507,7 +551,7 @@
     $app.innerHTML = `
       <div class="topline">${statusPill(live)}</div>
       <div class="ticker">${ticker}</div>
-      ${starBlock(pk, pop, U)}
+      ${starBlock(pk, pop, U, live, up)}
 
       <section class="card market">
         <div class="card-sub">지금 시장</div>
@@ -975,10 +1019,10 @@
     const act = t.dataset.act;
     if (act === "star") {
       state.star = state.star === t.dataset.v ? null : t.dataset.v;
-      Promise.all([getPicks(), getPopular(), base()]).then(([pk, pop, { U }]) => {
+      Promise.all([getPicks(), getPopular(), base(), getUpcoming()]).then(([pk, pop, { U, live }, up]) => {
         const old = document.getElementById("stars");
         if (!old) return;
-        old.outerHTML = starBlock(pk, pop, U);
+        old.outerHTML = starBlock(pk, pop, U, live, up);
         if (state.star === "picks") drawPicks();
       });
       return;

@@ -10,9 +10,13 @@ from email.utils import parsedate_to_datetime
 
 from common import KST, THEMES, get, now_kst, save
 
+# (출처, 주소, 형식). 한 곳이 막혀도 나머지로 채운다. 2026-12 한국경제 피드가 Actions에서 403(네이버 Referer 탓일 수 있어 빼고 요청)
 FEEDS = [
-    ("한국경제", "https://www.hankyung.com/feed/finance"),   # 증권
-    ("서울경제", "https://www.sedaily.com/rss/finance"),     # 금융
+    ("네이버 주요뉴스", "https://finance.naver.com/news/mainnews.naver", "naver"),   # 증권 주요 뉴스(언론사 여러 곳)
+    ("한국경제", "https://www.hankyung.com/feed/finance", "rss"),                    # 증권
+    ("매일경제", "https://www.mk.co.kr/rss/50200011/", "rss"),                       # 증권
+    ("연합뉴스", "https://www.yna.co.kr/rss/market.xml", "rss"),                     # 마켓+
+    ("서울경제", "https://www.sedaily.com/rss/finance", "rss"),                      # 금융
 ]
 KEEP_HOURS = 36
 MAX_ITEMS = 80
@@ -52,8 +56,37 @@ def tags_of(title):
     return tags
 
 
-def fetch(source, url):
-    xml = get(url, timeout=15, retries=2)
+NAVER_ROW = re.compile(r'<dd class="articleSubject">\s*<a href="([^"]+)"[^>]*>(.*?)</a>.*?<span class="press">(.*?)</span>.*?<span class="wdate">(.*?)</span>', re.S)
+
+
+def fetch_naver(url):
+    """네이버 증권 '주요뉴스' 목록(cp949 HTML). 링크는 네이버 뉴스 기사 주소로 바꾼다."""
+    page = get(url, encoding="cp949", timeout=15, retries=2, referer="https://finance.naver.com/")
+    out = []
+    for href, title, press, wdate in NAVER_ROW.findall(page):
+        href = html.unescape(href)
+        m = re.search(r"/article/(\d+)/(\d+)", href)
+        aid, oid = (re.search(r"article_id=(\d+)", href), re.search(r"office_id=(\d+)", href)) if not m else (None, None)
+        if m:
+            oid_s, aid_s = m.group(1), m.group(2)
+        elif aid and oid:
+            oid_s, aid_s = oid.group(1), aid.group(1)
+        else:
+            continue
+        try:
+            at = datetime.strptime(text(wdate)[:16], "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+        except ValueError:
+            continue
+        t = text(title)
+        out.append({"t": t, "u": f"https://n.news.naver.com/mnews/article/{oid_s}/{aid_s}",
+                    "s": text(press) or "네이버", "at": at.isoformat(timespec="minutes"), "tags": tags_of(t), "mkt": True})
+    return out
+
+
+def fetch(source, url, kind="rss"):
+    if kind == "naver":
+        return fetch_naver(url)
+    xml = get(url, timeout=15, retries=2, referer=None)
     out = []
     # 피드가 </rss> 없이 끝나는 경우가 있어 XML 파서 대신 item 단위로 읽는다
     for item in re.findall(r"<item\b.*?</item>", xml, re.S):
@@ -69,15 +102,15 @@ def fetch(source, url):
 
 
 def is_market(it):
-    return bool(it["tags"]) or any(k in it["t"] for k in MARKET)
+    return it.pop("mkt", False) or bool(it["tags"]) or any(k in it["t"] for k in MARKET)
 
 
 def main():
     since = now_kst() - timedelta(hours=KEEP_HOURS)
     items, ok = [], []
-    for source, url in FEEDS:
+    for source, url, kind in FEEDS:
         try:
-            got = fetch(source, url)
+            got = fetch(source, url, kind)
             items += got
             ok.append(source)
             print(f"  {source}: {len(got)}건")
@@ -93,7 +126,10 @@ def main():
             continue
         seen.add(key)
         uniq.append(it)
-    save("news.json", {"updated": now_kst().isoformat(timespec="seconds"), "sources": ok, "items": uniq[:MAX_ITEMS]})
+    # 화면 부제에는 실제로 실린 언론사 이름을 보여준다(네이버 주요뉴스는 여러 언론사)
+    shown = list(dict.fromkeys(it["s"] for it in uniq[:MAX_ITEMS]))
+    save("news.json", {"updated": now_kst().isoformat(timespec="seconds"), "sources": shown[:4] + (["외"] if len(shown) > 4 else []),
+                       "feeds": ok, "items": uniq[:MAX_ITEMS]})
     print(f"news.json {len(uniq[:MAX_ITEMS])}건")
     return 0
 

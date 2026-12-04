@@ -19,11 +19,14 @@ def now_kst():
     return datetime.now(KST)
 
 
-def get(url, encoding="utf-8", retries=3, timeout=20):
+def get(url, encoding="utf-8", retries=3, timeout=20, referer="https://m.stock.naver.com/"):
     last = None
+    headers = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8"}
+    if referer:
+        headers["Referer"] = referer
     for i in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": "https://m.stock.naver.com/"})
+            req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read().decode(encoding, errors="replace")
         except Exception as e:  # noqa: BLE001
