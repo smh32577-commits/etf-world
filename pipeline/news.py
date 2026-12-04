@@ -14,7 +14,7 @@ from common import KST, THEMES, get, now_kst, save
 FEEDS = [
     ("네이버 주요뉴스", "https://finance.naver.com/news/mainnews.naver", "naver"),   # 증권 주요 뉴스(언론사 여러 곳)
     ("한국경제", "https://www.hankyung.com/feed/finance", "rss"),                    # 증권
-    ("매일경제", "https://www.mk.co.kr/rss/50200011/", "rss"),                       # 증권
+    ("매일경제", "https://www.mk.co.kr/rss/50200011/", "rss_kst"),                   # 증권. 한국 시각을 +0000 으로 표기
     ("연합뉴스", "https://www.yna.co.kr/rss/market.xml", "rss"),                     # 마켓+
     ("서울경제", "https://www.sedaily.com/rss/finance", "rss"),                      # 금융
 ]
@@ -56,30 +56,40 @@ def tags_of(title):
     return tags
 
 
-NAVER_ROW = re.compile(r'<dd class="articleSubject">\s*<a href="([^"]+)"[^>]*>(.*?)</a>.*?<span class="press">(.*?)</span>.*?<span class="wdate">(.*?)</span>', re.S)
+NAVER_LINK = re.compile(r'<a\b[^>]*href="([^"]*(?:article_id=\d+[^"]*|/article/\d+/\d+[^"]*))"[^>]*>(.*?)</a>', re.S)
+NAVER_DATE = re.compile(r"(\d{4}[-.]\d{2}[-.]\d{2})\.?\s+(\d{2}:\d{2})")
 
 
 def fetch_naver(url):
-    """네이버 증권 '주요뉴스' 목록(cp949 HTML). 링크는 네이버 뉴스 기사 주소로 바꾼다."""
+    """네이버 증권 '주요뉴스' 목록. 기사 링크마다 뒤쪽에서 언론사·시각을 찾는다(HTML 구조가 바뀌어도 버티게 느슨하게)."""
     page = get(url, encoding="cp949", timeout=15, retries=2, referer="https://finance.naver.com/")
-    out = []
-    for href, title, press, wdate in NAVER_ROW.findall(page):
-        href = html.unescape(href)
-        m = re.search(r"/article/(\d+)/(\d+)", href)
-        aid, oid = (re.search(r"article_id=(\d+)", href), re.search(r"office_id=(\d+)", href)) if not m else (None, None)
-        if m:
-            oid_s, aid_s = m.group(1), m.group(2)
-        elif aid and oid:
-            oid_s, aid_s = oid.group(1), aid.group(1)
+    out, seen = [], set()
+    for m in NAVER_LINK.finditer(page):
+        href, t = html.unescape(m.group(1)), text(m.group(2))
+        if len(t) < 8:                                            # 사진 링크·"더보기" 등
+            continue
+        p = re.search(r"/article/(\d+)/(\d+)", href)
+        if p:
+            oid, aid = p.group(1), p.group(2)
         else:
+            a_, o_ = re.search(r"article_id=(\d+)", href), re.search(r"office_id=(\d+)", href)
+            if not (a_ and o_):
+                continue
+            oid, aid = o_.group(1), a_.group(1)
+        if aid in seen:
+            continue
+        tail = page[m.end(): m.end() + 1500]
+        d = NAVER_DATE.search(tail)
+        if not d:
             continue
         try:
-            at = datetime.strptime(text(wdate)[:16], "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+            at = datetime.strptime(f"{d.group(1).replace('.', '-')} {d.group(2)}", "%Y-%m-%d %H:%M").replace(tzinfo=KST)
         except ValueError:
             continue
-        t = text(title)
-        out.append({"t": t, "u": f"https://n.news.naver.com/mnews/article/{oid_s}/{aid_s}",
-                    "s": text(press) or "네이버", "at": at.isoformat(timespec="minutes"), "tags": tags_of(t), "mkt": True})
+        pr = re.search(r'class="press"[^>]*>(.*?)</', tail, re.S)
+        seen.add(aid)
+        out.append({"t": t, "u": f"https://n.news.naver.com/mnews/article/{oid}/{aid}",
+                    "s": text(pr.group(1)) if pr else "네이버", "at": at.isoformat(timespec="minutes"), "tags": tags_of(t), "mkt": True})
     return out
 
 
@@ -87,6 +97,7 @@ def fetch(source, url, kind="rss"):
     if kind == "naver":
         return fetch_naver(url)
     xml = get(url, timeout=15, retries=2, referer=None)
+    kst_label = kind == "rss_kst"
     out = []
     # 피드가 </rss> 없이 끝나는 경우가 있어 XML 파서 대신 item 단위로 읽는다
     for item in re.findall(r"<item\b.*?</item>", xml, re.S):
@@ -94,9 +105,12 @@ def fetch(source, url, kind="rss"):
         if not title or not link.startswith("http"):
             continue
         try:
-            at = parsedate_to_datetime(pub).astimezone(KST)
+            at = parsedate_to_datetime(pub)
+            at = at.replace(tzinfo=KST) if kst_label else at.astimezone(KST)
         except (TypeError, ValueError):
             continue
+        if at > now_kst() + timedelta(minutes=15):              # 시간대 표기가 틀린 피드 대비(미래 시각이면 9시간 당김)
+            at -= timedelta(hours=9)
         out.append({"t": title, "u": link, "s": source, "at": at.isoformat(timespec="minutes"), "tags": tags_of(title)})
     return out
 
