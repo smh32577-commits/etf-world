@@ -1,140 +1,131 @@
 {
- "generatedAt": "2026-12-04T10:26:00+09:00",
- "dataAsOf": "2026-12-04T10:17:48+09:00",
+ "generatedAt": "2026-12-07T10:29:15+09:00",
+ "dataAsOf": "2026-12-07T10:15:56+09:00",
  "session": "장중 10시",
  "market": {
-  "headline": "美 반도체 3.9% 반등에 코스피 5,650선, 반도체·양자컴퓨팅·사이버보안 ETF 강세",
+  "headline": "오픈AI·엔비디아 악재에 美 반도체 6% 급락, 코스피 강세 출발 뒤 하락 전환…금·은·보안 ETF는 강세",
   "points": [
-   "우리 데이터로 10:17 기준 코스피 5,652.86(+2.44%), 코스닥 753.56(-0.34%)이에요. 숫자는 10시 기준이라 장중에 바뀔 수 있어요.",
-   "기사에선 간밤 필라델피아 반도체지수가 3.9% 올라 10,000선을 되찾은 영향으로 삼성전자·SK하이닉스가 강세를 이끌고, 외국인이 6거래일째 순매수 중이라고 전했어요.",
-   "코스피는 7거래일째 오름세예요. 반면 휴머노이드 로봇·우주항공·조선 ETF는 2~4% 밀렸어요.",
-   "원/달러 환율은 1,314.5원으로 0.47% 내렸어요(우리 데이터)."
+   "우리 데이터로 10:15 기준 코스피 5,164.26(-1.47%), 코스닥 704.04(-1.03%)예요. 숫자는 10시 기준이라 장중에 바뀔 수 있어요.",
+   "기사에선 코스피가 1.90% 오른 5,341로 출발했지만 몇 분 만에 상승분을 반납했고, 외국인·개인이 팔고 기관이 사는 흐름이라고 전했어요.",
+   "간밤(4일) 미국은 오픈AI 매출 정체 보도와 엔비디아 분기보고서 지연이 겹쳐 나스닥 -2.37%, 필라델피아 반도체지수 -6.4%로 마감했어요.",
+   "원/달러 환율은 1,316.7원으로 0.41% 내렸어요(우리 데이터). 거래대금 1위는 KODEX 인버스(약 6,993억원)예요."
   ]
  },
  "items": [
   {
    "codes": [
+    "091160",
     "396500",
     "0167A0",
     "395160",
-    "0182R0",
-    "091160",
+    "476260",
+    "475300",
+    "0239Z0",
+    "388420",
+    "494220",
     "069500",
-    "102110",
-    "381180"
+    "102110"
    ],
    "title": "국내 반도체·코스피200 ETF",
-   "tone": "up",
-   "summary": "미국 반도체 반등에 SK하이닉스·삼성전자가 오르며 반도체 ETF가 3~5%, 코스피200 ETF가 3%대 올랐어요.",
-   "points": [
-    "우리 데이터로 SOL AI반도체TOP2플러스 +4.78%, TIGER 반도체TOP10 +4.51%, KODEX 200 +3.09%예요. 구성종목은 SK하이닉스 +5.8%, SK스퀘어 +5.2%, 삼성전자 +3.9%예요.",
-    "기사에선 간밤 필라델피아 반도체지수가 3.9% 올라 30개 종목 중 29개가 상승했고, 그 영향으로 국내 반도체 대형주가 장 초반 상승을 이끌었다고 전했어요.",
-    "장 초반 외국인은 1,679억원 순매수, 기관은 2,156억원 순매도였어요(서울신문, 장 초반 기준)."
-   ],
-   "watch": "외국인 순매수가 오후까지 이어지는지, 기관 매도 규모",
-   "sources": [
-    {
-     "t": "서울신문 · [서울데이터랩]코스피, 장 초반 5619.51로 출발 후 강세 지속…반도체 대형주가 상승 주도",
-     "u": "https://seoul.co.kr/news/economy/securities/2026/12/04/20261204500029"
-    },
-    {
-     "t": "뉴스1 · 코스피, 외인 '사자'에 7일째 상승…장 초반 5600선 회복[개장시황]",
-     "u": "https://www.news1.kr/finance/market-exr/6375922"
-    },
-    {
-     "t": "TradingKey · US Stocks Diverge on Thursday as Chip Stocks Lead Market, Philadelphia Semiconductor Index Reclaims 10,000",
-     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334017-chip-stocks-rally-sox-reclaims-10000-sandisk-and-anthropic-jump-tradingkey"
-    }
-   ]
-  },
-  {
-   "codes": [
-    "0023A0",
-    "498270",
-    "0020H0",
-    "0018Z0",
-    "0023B0",
-    "418670"
-   ],
-   "title": "미국 양자컴퓨팅·사이버보안 ETF",
-   "tone": "up",
-   "summary": "미 국가안보국(NSA)의 양자내성암호 전환 권고 뒤 미국 양자·보안주가 급등해 관련 ETF가 6~11% 올랐어요.",
-   "points": [
-    "우리 데이터로 SOL 미국양자컴퓨팅TOP10 +11.05%, TIGER 글로벌AI사이버보안 +9.00%, KIWOOM 미국양자컴퓨팅 +8.85%예요. 아이온큐 +20.2%, 리게티 +16.0%, 팔로알토 +15.7%가 끌어올렸어요.",
-    "기사에선 NSA 등이 AI 발전으로 현재 암호체계가 위협받을 수 있다며 양자내성암호로 서둘러 전환하라고 권고했고, 아이온큐·리게티·디웨이브가 13~20% 올랐다고 전했어요.",
-    "한국 시간 아침 들어 오른 폭이라 단기 변동성이 클 수 있어요(추정)."
-   ],
-   "watch": "미국장에서 양자·보안주 강세가 이어지는지, 아이온큐 콘퍼런스 발언",
-   "sources": [
-    {
-     "t": "Yahoo Finance · Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-222937651.html"
-    },
-    {
-     "t": "N Globe · US stocks end mixed on Dec 3: S&P edges up, Dow's seven-day winning streak ends as cybersecurity shares jump",
-     "u": "https://nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
-    }
-   ]
-  },
-  {
-   "codes": [
-    "0233N0",
-    "0238F0",
-    "0246X0"
-   ],
-   "title": "메모리 반도체 ETF",
-   "tone": "up",
-   "summary": "샌디스크·마이크론 급등에 해외 메모리 비중이 큰 ETF가 6~7% 올랐어요.",
-   "points": [
-    "우리 데이터로 RISE 글로벌AI낸드메모리반도체 +7.33%, KODEX 미국AI메모리TOP2플러스 +5.92%, SOL 글로벌DRAM반도체플러스 +5.89%예요.",
-    "기사에선 샌디스크가 12% 급등했고 마이크론(+5.8%)·AMD(+7.1%)가 나스닥을 받쳤다고 전했어요."
-   ],
-   "watch": "마이크론 실적 발표 일정과 메모리 가격 지표",
-   "sources": [
-    {
-     "t": "TradingKey · US Stocks Diverge on Thursday as Chip Stocks Lead Market, Philadelphia Semiconductor Index Reclaims 10,000",
-     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334017-chip-stocks-rally-sox-reclaims-10000-sandisk-and-anthropic-jump-tradingkey"
-    },
-    {
-     "t": "N Globe · US stocks end mixed on Dec 3: S&P edges up, Dow's seven-day winning streak ends as cybersecurity shares jump",
-     "u": "https://nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
-    }
-   ]
-  },
-  {
-   "codes": [
-    "0148J0",
-    "0177X0",
-    "0155N0",
-    "0207G0",
-    "421320"
-   ],
-   "title": "휴머노이드 로봇·우주항공 ETF",
    "tone": "down",
-   "summary": "한 달 새 30~55% 오른 로봇·우주항공 ETF가 3~4% 밀렸어요.",
+   "summary": "美 반도체 급락 여파로 국내 반도체 ETF가 3~6% 내렸고, 코스피200 ETF도 1.7% 밀렸어요.",
    "points": [
-    "우리 데이터로 TIGER 코리아휴머노이드로봇산업 -4.17%, SOL 우주항공밸류체인 -3.58%, PLUS 우주항공 -3.24%예요. 레인보우로보틱스 -7.4%, 스피어 -10.2%, 쎄트렉아이 -6.0%가 끌어내렸어요.",
-    "두 테마 모두 1개월 수익률 상위에 있어 차익실현 매물이 나온 것으로 보여요(추정)."
+    "우리 데이터로 HANARO 반도체핵심공정주도주 -5.72%, KODEX 반도체 -4.09%, KODEX AI반도체TOP2플러스 -3.32%, KODEX 200 -1.71%예요. 구성종목은 SK스퀘어 -5.0%, SK하이닉스 -2.7%, 삼성전자 -2.1%, 브이엠 -10.6%예요.",
+    "기사에선 월스트리트저널이 오픈AI의 11월 말 연환산 매출이 내부 목표보다 약 20% 낮다고 보도하면서 AI 수익성·HBM 수요 우려가 커졌다고 전했어요. 4일 코스피는 이미 5.01% 급락했어요.",
+    "9시 40분 무렵 외국인은 2,765억원 순매도, 기관은 3,347억원 순매수였어요(세계일보, 장 초반 기준)."
    ],
-   "watch": "반도체로 쏠린 수급이 오후에 테마주로 돌아오는지",
-   "sources": []
+   "watch": "외국인 매도가 오후까지 이어지는지, 8~9일 FOMC 결과",
+   "sources": [
+    {
+     "t": "세계일보 · 강세 출발한 코스피, 장 초반 하락 전환…AI 악재에 외국인·개인 ‘팔자’",
+     "u": "https://www.segye.com/newsView/20261207504587"
+    },
+    {
+     "t": "세계일보 · 삼성전자·SK하이닉스 6%대 급락…오픈AI 매출 정체에 엔비디아 결함까지",
+     "u": "https://segye.com/newsView/20261207500858"
+    }
+   ]
   },
   {
    "codes": [
-    "466920",
-    "494670",
-    "0115D0",
-    "0141S0"
+    "381180",
+    "0151S0",
+    "0142D0",
+    "133690",
+    "379810"
    ],
-   "title": "조선 ETF",
+   "title": "미국 AI반도체·데이터센터 ETF",
    "tone": "down",
-   "summary": "HD현대중공업·삼성중공업이 내리며 조선 ETF가 2~3% 약세예요.",
+   "summary": "엔비디아·브로드컴·오라클이 8~10% 떨어지면서 미국 AI반도체·데이터센터 ETF가 4~7% 내렸어요.",
    "points": [
-    "우리 데이터로 SOL 조선TOP3플러스 -2.12%, KODEX 조선TOP10 -2.12%, SOL 조선기자재 -2.83%예요. HD현대중공업 -3.3%, 삼성중공업 -2.5%예요.",
-    "오늘 하락 이유를 다룬 기사는 찾지 못했어요. 반도체로 매수세가 몰린 영향일 수 있어요(추정)."
+    "우리 데이터로 TIGER 미국AI데이터센터TOP4Plus -7.38%, KODEX 미국AI반도체TOP3플러스 -5.07%, TIGER 미국필라델피아반도체나스닥 -3.78%예요. 구성종목은 NVDA -11.3%, AVGO -9.3%, ORCL -10.6%, CRWV -14.9%예요(시간외 거래 반영 시세라 기사 종가와 다를 수 있어요).",
+    "기사에선 엔비디아가 분기보고서(10-Q) 제출 기한을 지키지 못한다고 밝히고 내부통제 결함을 공시한 데다, 오라클은 오픈AI와의 대형 데이터센터 계약 탓에 2023년 5월 이후 최저로 밀렸다고 전했어요.",
+    "나스닥100 ETF는 1.5% 내려 낙폭이 상대적으로 작았어요."
    ],
-   "watch": "수주 공시와 오후 외국인 수급",
-   "sources": []
+   "watch": "엔비디아가 유예 기한(9일)까지 보고서를 내는지",
+   "sources": [
+    {
+     "t": "연합뉴스 · 뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+     "u": "https://supple.kr/news/cmx9k41tfg3nodgw0pv3yptas"
+    },
+    {
+     "t": "세계일보 · 삼성전자·SK하이닉스 6%대 급락…오픈AI 매출 정체에 엔비디아 결함까지",
+     "u": "https://segye.com/newsView/20261207500858"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "0189B0",
+    "0172V0",
+    "144600",
+    "473640",
+    "132030",
+    "0022T0",
+    "0064K0",
+    "0072R0",
+    "411060"
+   ],
+   "title": "금·은 ETF",
+   "tone": "up",
+   "summary": "미국 고용 감소에 금리 부담이 줄면서 금·은 ETF가 3~6% 올랐어요.",
+   "points": [
+    "우리 데이터로 TIGER 은액티브 +6.31%, HANARO 글로벌금채굴기업 +6.22%, KODEX 은선물(H) +6.06%, TIGER KRX금현물 +3.01%예요.",
+    "기사에선 미국 11월 비농업 고용이 6천명 줄어 예상(약 9만명 증가)을 크게 밑돌았고, 국채금리·달러가 내리면서 금 현물이 1.6% 올라 온스당 3,790달러 안팎이 됐다고 전했어요.",
+    "금·은 ETF는 1개월로는 아직 -10~-14%예요(우리 데이터)."
+   ],
+   "watch": "FOMC에서 내년 금리 전망이 어떻게 나오는지",
+   "sources": [
+    {
+     "t": "Kitco · Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals",
+     "u": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "418670",
+    "0103T0"
+   ],
+   "title": "사이버보안 ETF",
+   "tone": "up",
+   "summary": "'AI발 암호체계 위협' 우려와 센티넬원 호실적이 겹쳐 사이버보안 ETF가 4% 넘게 올랐어요.",
+   "points": [
+    "우리 데이터로 TIGER 글로벌AI사이버보안 +4.46%, 1Q K소버린AI +3.19%예요. 구성종목은 센티넬원(S) +20.2%, 포티넷 +7.9%, 안랩 +11.4%, 삼성에스디에스 +9.0%예요.",
+    "기사에선 센티넬원이 매출 22% 증가와 연간 전망 상향을 내놓아 4일 장중 15% 넘게 올랐고, 같은 날 빅테크들이 양자내성암호(PQC) 전환을 촉구하며 보안주가 강세였다고 전했어요.",
+    "국내 보안주는 4일에도 AI가 암호체계를 무력화할 수 있다는 우려로 급등했어요. 오늘 강세도 같은 재료가 이어진 것으로 보여요(추정)."
+   ],
+   "watch": "보안주 급등 뒤 차익 매물이 나오는지",
+   "sources": [
+    {
+     "t": "Unusual Whales · SentinelOne stock jumps on raised outlook after fiscal third quarter",
+     "u": "https://unusualwhales.com/news/sentinelone-stock-jumps-raised-outlook-fiscal-third-quarter-2026-12-04"
+    },
+    {
+     "t": "머니투데이 · 해킹 이어 암호체계 파훼 우려까지…보안주 또 급등세",
+     "u": "https://supple.kr/news/cmx89bika2jpiqv7i1talwosd"
+    }
+   ]
   }
  ]
 }
