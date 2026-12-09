@@ -1,99 +1,164 @@
 {
- "generatedAt": "2026-12-08T10:30:00+09:00",
- "dataAsOf": "2026-12-08T10:15+09:00",
- "note": "12/8 10:15 시세 기준 최근 1주·1개월 수익률",
+ "generatedAt": "2026-12-09T10:35:00+09:00",
+ "dataAsOf": "2026-12-09T10:13+09:00",
+ "note": "12/9 10:13 시세 기준 최근 1주·1개월 수익률",
  "items": [
   {
-   "codes": ["487240", "491820", "0117V0", "139220", "117700", "138530", "469170"],
+   "codes": [
+    "418670",
+    "498270",
+    "0023A0"
+   ],
    "period": "1주 · 1개월",
-   "title": "전력설비·건설·그룹주, 1주 +7~8%",
+   "title": "사이버보안·양자컴퓨팅, 1주 +8~17%",
    "tone": "up",
-   "summary": "전력설비 ETF가 1주·1개월 모두 상위이고, 이번 주엔 건설·LG그룹·포스코그룹 ETF도 1주 상위에 올랐어요.",
+   "summary": "AI 해킹 우려로 보안주가 다시 오르면서 TIGER 글로벌AI사이버보안이 1주 +16.75%, 1개월 +26.62%로 위쪽에 있어요.",
    "points": [
-    "우리 데이터로 KODEX AI전력핵심설비 1주 +8.4%·1개월 +22.7%, TIGER 코리아AI전력기기TOP3플러스 1개월 +23.3%예요. TIGER 200 건설 1주 +8.3%, TIGER LG그룹플러스 +7.9%, ACE 포스코그룹포커스 +7.4%예요.",
-    "기사에선 미국 하원이 에너지 인프라 인허가 간소화 법안을 통과시켜 송배전 투자가 빨라질 것이란 기대를 전력설비 강세 이유로 꼽았어요. 오늘 10시엔 전력설비 ETF가 2% 안팎 내렸어요.",
-    "포스코그룹은 오늘 리튬 수급 개선·철강 원가 하락 기대로 +4.8%예요. 건설·LG그룹 ETF의 1주 강세 원인은 기사로 확인하지 못했어요."
+    "우리 데이터로 1주 수익률은 TIGER 글로벌AI사이버보안 +16.75%, KIWOOM 미국양자컴퓨팅 +8.42%, SOL 미국양자컴퓨팅TOP10 +8.27%예요.",
+    "기사에선 AI 관련 보안 위험과 NSA 경고로 8일 포티넷이 10% 가까이, 크라우드스트라이크가 5% 올랐다고 전했어요.",
+    "양자컴퓨팅은 오늘 장중 KoAct 글로벌양자컴퓨팅액티브가 -5.13%로 하루 변동이 커요(우리 데이터)."
    ],
    "sources": [
-    {"t": "이투데이 · [특징주] LS일렉트릭·대원전선우 강세…美 전력망 투자 확대 기대", "u": "https://supple.kr/news/cmx6tily77375qv7i6qkiga3a"},
-    {"t": "글로벌이코노믹 · [특징주] 철강주, 원재료 가격 하락 등 수익성 개선 기대.. 동반 '강세'", "u": "https://www.g-enews.com/article/Economy/2026/12/20261208095322933344093b5d4e_1"}
+    {
+     "t": "TLDR Daily News · Stocks Rebound as Cybersecurity Shares Surge Ahead of Fed Rate Decision",
+     "u": "https://tldrdailynews.com/news/business/markets/stocks-rebound-as-cybersecurity-shares-surge-ahead-of-fed-rate-decision-jsw20rlss4"
+    },
+    {
+     "t": "머니투데이 · 해킹 이어 암호체계 파훼 우려까지…보안주 또 급등세",
+     "u": "https://supple.kr/news/cmx89bika2jpiqv7i1talwosd"
+    }
    ]
   },
   {
-   "codes": ["0023A0", "418670", "498270"],
-   "period": "1주 · 1개월",
-   "title": "양자컴퓨팅·사이버보안, 1주 +7~11%",
-   "tone": "up",
-   "summary": "AI의 암호체계 위협 경고로 오른 양자컴퓨팅·보안 ETF가 1주 상위지만, 오늘은 고평가 논란에 되밀리고 있어요.",
-   "points": [
-    "우리 데이터로 SOL 미국양자컴퓨팅TOP10 1주 +11.2%, TIGER 글로벌AI사이버보안 1주 +8.3%·1개월 +19.3%, KIWOOM 미국양자컴퓨팅 1주 +7.4%예요.",
-    "기사에선 미국 국가안보국(NSA)이 AI의 발견이 암호체계에 위협이 된다고 밝히고 양자내성암호 전환이 거론되면서 보안주가 급등했다고 전했어요.",
-    "7일 미국에선 보안주 고평가 지적에 크라우드스트라이크 -8% 등 되돌림이 나왔고, 오늘 사이버보안 ETF는 -5.6%, 양자컴퓨팅 ETF는 -2~3%예요."
+   "codes": [
+    "138530",
+    "469170",
+    "461950",
+    "455860",
+    "157490",
+    "139220",
+    "447430"
    ],
-   "sources": [
-    {"t": "머니투데이 · 해킹 이어 암호체계 파훼 우려까지…보안주 또 급등세", "u": "https://supple.kr/news/cmx89bika2jpiqv7i1talwosd"},
-    {"t": "Yahoo Finance · Rubrik Sinks 10%, SailPoint Down 10% as Pricey Cybersecurity Stocks Show \"Their Own Vulnerabilities\"", "u": "https://finance.yahoo.com/markets/stocks/articles/rubrik-sinks-10-sailpoint-down-211709810.html"}
-   ]
-  },
-  {
-   "codes": ["0207G0", "421320", "0148J0", "0177X0", "469070", "475050", "0185L0"],
-   "period": "1주 · 1개월",
-   "title": "우주항공·K휴머노이드, 1개월 +21~27%",
-   "tone": "flat",
-   "summary": "우주항공·국내 휴머노이드 로봇 ETF는 1개월 상위지만, 글로벌 휴머노이드 ETF는 1주 하위로 엇갈려요.",
-   "points": [
-    "우리 데이터로 SOL 우주항공밸류체인 1개월 +27.4%, TIGER 코리아휴머노이드로봇산업 +27.0%, ACE K휴머노이드로봇산업TOP2+ +23.5%, PLUS 우주항공 +21.8%, ACE KPOP포커스 +17.1%예요.",
-    "기사에선 엔비디아·스페이스X의 우주 컴퓨팅 구상과 미국 FCC의 스페이스X 우주 데이터센터 위성 발사 허가를 우주항공주 반등 이유로 꼽았어요.",
-    "TIME 글로벌휴머노이드로봇산업액티브는 테슬라 급락 여파로 1주 -9.2%예요(추정). 국내 휴머노이드 ETF의 1개월 상승 원인은 기사로 확인하지 못했어요."
-   ],
-   "sources": [
-    {"t": "한국경제 · 미리 계산기 두드려 보니 '돈방석'…하루 만에 18% 터졌다 [종목+]", "u": "https://www.hankyung.com/article/2026120374016"}
-   ]
-  },
-  {
-   "codes": ["0223A0", "261070", "0162Y0", "0163Y0", "0220B0", "457480"],
    "period": "1주",
-   "title": "코스닥·바이오·테슬라, 1주 -8~-10%",
-   "tone": "down",
-   "summary": "코스닥 급락과 바이오·테슬라 악재가 겹쳐 코스닥 액티브·바이오·테슬라 ETF가 1주 하위권이에요.",
+   "title": "2차전지·포스코·LG그룹·건설, 1주 +7~10%",
+   "tone": "up",
+   "summary": "반도체가 쉬는 사이 2차전지 소재·그룹주·건설·주주환원 ETF가 1주 7~10% 올랐어요.",
    "points": [
-    "우리 데이터로 RISE 코스닥커버드콜액티브 1주 -9.8%, TIGER 코스닥150바이오테크 -9.0%, ACE 테슬라밸류체인액티브 -8.8%, TIME 코스닥액티브 -8.0%예요.",
-    "기사에선 4일 오픈AI 매출 정체 보도 등 AI 악재로 코스닥이 5.92% 급락했다고 전했어요. 오늘은 펩트론이 장 전 22% 넘게 빠지며 바이오 ETF가 4%대 내렸어요.",
-    "테슬라는 7일 스페이스X와의 합병 협상 중단으로 10% 넘게 하락했어요."
+    "우리 데이터로 1주 수익률은 TIGER LG그룹플러스 +9.52%, ACE 포스코그룹포커스 +9.12%, KODEX 2차전지핵심소재10 +8.23%, SOL 2차전지소부장Fn +8.21%, TIGER 소프트웨어 +7.38%, TIGER 200 건설 +7.32%, ACE 주주환원가치주액티브 +7.02%예요.",
+    "기사에선 원재료 가격 하락에 따른 철강 수익성 개선 기대로 포스코그룹 등 철강주가 함께 올랐다고 전했어요.",
+    "1주 테마 평균은 2차전지 +5.19%로 반도체(-6.50%)와 반대 방향이에요(우리 데이터). 반도체에서 빠진 돈이 옮겨간 흐름으로 보여요(추정)."
    ],
    "sources": [
-    {"t": "머니투데이 · \"아침에 팔 걸\"…5600 뚫었던 코스피, 오픈AI·젠슨황 쇼크에 5% 급락", "u": "https://www.mt.co.kr/article/2026120415291220236"},
-    {"t": "CP24(AP) · Market turmoil hits tech again as Nasdaq slides 1.7% and Tesla tumbles 10%", "u": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"}
+    {
+     "t": "글로벌이코노믹 · [특징주] 철강주, 원재료 가격 하락 등 수익성 개선 기대.. 동반 '강세'",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/20261208095322933344093b5d4e_1"
+    }
    ]
   },
   {
-   "codes": ["0142D0", "0123G0", "0051G0", "473490", "0131V0"],
+   "codes": [
+    "0148J0",
+    "0155N0",
+    "0177X0",
+    "469070",
+    "0207G0",
+    "421320"
+   ],
    "period": "1개월",
-   "title": "미국 AI데이터센터·SMR·AI반도체, 1개월 -16~-23%",
-   "tone": "down",
-   "summary": "AI 투자 둔화 우려와 엔비디아 악재가 이어지며 미국 AI 인프라 ETF가 1개월 하위권이에요.",
+   "title": "K휴머노이드·우주항공, 1개월 +19~29%",
+   "tone": "up",
+   "summary": "로봇 테마가 1개월 평균 +9.82%로 테마 중 가장 강하고, 휴머노이드·우주항공 ETF가 1개월 20%대 올랐어요.",
    "points": [
-    "우리 데이터로 TIGER 미국AI데이터센터TOP4Plus 1개월 -23.0%, TIGER 미국AI전력SMR -19.8%, SOL 미국원자력SMR -16.7%, KIWOOM 글로벌AI반도체 -16.4%, 1Q 미국우주항공테크 -15.8%예요.",
-    "기사에선 엔비디아가 분기보고서 제출을 미루고 내부 재무통제 취약점을 밝힌 데다, 오픈AI 매출 정체 보도까지 겹쳐 AI주 매도가 이어졌다고 전했어요.",
-    "SMR·전력 관련 미국주가 함께 빠진 건 AI 데이터센터 전력 수요 기대가 꺾인 영향으로 보여요(추정)."
+    "우리 데이터로 1개월 수익률은 TIGER 코리아휴머노이드로봇산업 +28.88%, HANARO K휴머노이드테마TOP10 +25.78%, ACE K휴머노이드로봇산업TOP2+ +24.04%, SOL 우주항공밸류체인 +22.92%예요.",
+    "오늘은 현대모비스(+9.0%)가 현대차그룹 비중이 큰 휴머노이드 ETF를 끌어올렸어요. 기사에선 보스턴다이나믹스 투자 유치가 현대차그룹 재료로 꼽혔어요."
    ],
    "sources": [
-    {"t": "Motley Fool · Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10%", "u": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"}
+    {
+     "t": "파이낸셜뉴스 · 반도체에 눌린 코스피…현대차그룹주로 번진 매수세 [종목 NOW]",
+     "u": "https://www.fnnews.com/news/202612090955011059"
+    },
+    {
+     "t": "한국경제 · 미리 계산기 두드려 보니 '돈방석'…하루 만에 18% 터졌다 [종목+]",
+     "u": "https://www.hankyung.com/article/2026120374016"
+    }
    ]
   },
   {
-   "codes": ["372330", "371160", "0043Y0", "0048K0", "0053L0", "0172V0", "160580"],
-   "period": "1주 · 1개월",
-   "title": "중국 기술주·은·구리, 1개월 -15~-16%",
-   "tone": "down",
-   "summary": "항셍테크·중국 AI·중국 휴머노이드 ETF와 은·구리 실물 ETF가 1주·1개월 하위권이에요.",
+   "codes": [
+    "0117V0",
+    "491820",
+    "487240"
+   ],
+   "period": "1개월",
+   "title": "국내 전력설비, 1개월 +19~20%",
+   "tone": "up",
+   "summary": "효성중공업·LS ELECTRIC·HD현대일렉트릭 중심 전력설비 ETF가 1개월 19~20% 올랐지만 오늘은 -2.9% 쉬어가고 있어요.",
    "points": [
-    "우리 데이터로 KODEX 차이나항셍테크 1개월 -15.8%, TIME 차이나AI테크액티브 1개월 -15.6%·1주 -7.8%, KODEX 차이나휴머노이드로봇 1주 -8.5%예요. 중국 테마 평균은 1주 -5.1%로 가장 약해요.",
-    "기사에선 미국 AI주 급락이 홍콩 증시로 번져 항셍테크지수가 크게 흔들렸다고 전했어요.",
-    "1Q 은액티브 1개월 -16.3%, TIGER 구리실물 -15.6%예요. 금·원자재 테마는 1개월 -10.3%지만 1주로는 +3.1%로 반등 중이에요. 원자재 약세 원인은 이번에 기사로 확인하지 못했어요."
+    "우리 데이터로 1개월 수익률은 TIGER 코리아AI전력기기TOP3플러스 +19.69%, HANARO 전력설비투자 +19.26%, KODEX AI전력핵심설비 +19.11%예요.",
+    "기사에선 미국 전력망 투자 확대 기대가 전력기기주 강세 이유로 꼽혔어요.",
+    "오늘 전력·원자력 테마는 -2.31%로 반도체 다음으로 약해요(우리 데이터)."
    ],
    "sources": [
-    {"t": "SCMP · Hong Kong stocks rebound to pare steep losses following US tech rout", "u": "https://scmp.com/business/markets/article/3375424/new-19-month-low-hong-kong-stocks-plunge-ai-sell-spreads-asia"}
+    {
+     "t": "이투데이 · [특징주] LS일렉트릭·대원전선우 강세…美 전력망 투자 확대 기대",
+     "u": "https://supple.kr/news/cmx6tily77375qv7i6qkiga3a"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "0151S0",
+    "479620",
+    "0142D0",
+    "0181B0",
+    "483320",
+    "497570",
+    "0123G0",
+    "446770",
+    "390390",
+    "473490"
+   ],
+   "period": "1주 · 1개월",
+   "title": "미국 AI반도체·데이터센터·SMR, 1개월 -17~-27%",
+   "tone": "down",
+   "summary": "엔비디아 악재와 메모리 고점 우려가 겹쳐 미국 AI반도체·데이터센터 ETF가 1주 -8~-10%, 1개월 -17~-27%로 아래쪽에 몰렸어요.",
+   "points": [
+    "우리 데이터로 1개월 수익률은 TIGER 미국AI데이터센터TOP4Plus -26.55%, TIGER 미국AI전력SMR -18.59%, TIGER 미국필라델피아AI반도체나스닥 -18.46%, KODEX 미국반도체 -16.75%예요.",
+    "기사에선 번스타인이 메모리 가격이 6~12개월 안에 정점을 찍을 수 있다며 마이크론 의견을 낮췄고, 엔비디아는 분기보고서 지연 여파로 약세가 이어졌다고 전했어요.",
+    "반도체 테마 1개월 평균은 -9.37%예요(우리 데이터)."
+   ],
+   "sources": [
+    {
+     "t": "GuruFocus · Bernstein Downgrades Micron (MU) on Memory Price Peak Concerns",
+     "u": "https://www.gurufocus.com/news/9242544/bernstein-downgrades-micron-mu-on-memory-price-peak-concerns"
+    },
+    {
+     "t": "Motley Fool · Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10%",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "457480",
+    "395290",
+    "228810",
+    "0172V0"
+   ],
+   "period": "1주 · 1개월",
+   "title": "테슬라·K-POP·은, 1주 -8~-11%",
+   "tone": "down",
+   "summary": "테슬라 급락으로 테슬라 밸류체인 ETF가 1주 -10.65%, K-POP·미디어 ETF가 1주 -8%대, 은 ETF가 1개월 -16.50%예요.",
+   "points": [
+    "우리 데이터로 1주 수익률은 ACE 테슬라밸류체인액티브 -10.65%, HANARO Fn K-POP&미디어 -8.52%, TIGER 미디어컨텐츠 -8.44%, 1개월은 1Q 은액티브 -16.50%예요.",
+    "기사에선 테슬라가 스페이스X 합병 협상 중단 여파로 7일 10% 급락했다고 전했어요.",
+    "K-POP·미디어와 은 약세는 기사로 원인을 확인하지 못했어요. 위험자산 회피 흐름의 영향으로 보여요(추정)."
+   ],
+   "sources": [
+    {
+     "t": "CP24(AP) · Market turmoil hits tech again as Nasdaq slides 1.7% and Tesla tumbles 10%",
+     "u": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+    }
    ]
   }
  ]
