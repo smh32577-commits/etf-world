@@ -1,0 +1,42 @@
+{
+ "generatedAt": "2026-12-04T11:10:00+09:00",
+ "note": "운용사·거래소 발표 기사 기준. 일정은 바뀔 수 있어요.",
+ "items": [
+  {
+   "market": "국내",
+   "date": "12/8",
+   "status": "상장 예정",
+   "name": "SOL 마이크론커버드콜채권혼합",
+   "issuer": "신한자산운용",
+   "summary": "마이크론 30%와 국고채·통안채 70%를 담고, 마이크론 일부에만 콜옵션을 팔아 매월 분배해요. 퇴직연금 계좌에서 100% 투자할 수 있어요.",
+   "source": {
+    "t": "서울경제 · 신한운용 'SOL 마이크론커버드콜채권혼합' ETF, 8일 상장",
+    "u": "https://m.sedaily.com/article/20122098"
+   }
+  },
+  {
+   "market": "국내",
+   "date": "12/1",
+   "status": "상장",
+   "name": "TIGER 미국3개지수액티브 외 2종",
+   "issuer": "미래에셋·한국투자신탁·IBK",
+   "summary": "S&P500·나스닥100·미국배당다우존스 ETF에 나눠 담는 TIGER 미국3개지수액티브, ACE 미국AI TOP6 Plus, IBK K-AI반도체코어테크TOP3채권혼합50이 함께 상장했어요.",
+   "source": {
+    "t": "뉴스핌 · 한국거래소, AI 반도체·미국 대표지수 투자 ETF 3종 상장",
+    "u": "https://www.newspim.com/news/view/20261127001183"
+   }
+  },
+  {
+   "market": "미국",
+   "date": "12/2",
+   "status": "출시",
+   "name": "REX 성장·인컴 ETF 4종 (FII · AGII · CGII · NDII)",
+   "issuer": "REX Shares",
+   "summary": "FANG·혁신, AI, 크립토, 나스닥100 성장·인컴 ETF 4종이 나스닥에 상장했어요. 이름으로 보면 분배형 전략이에요(추정).",
+   "source": {
+    "t": "FinScans · Nasdaq Lists Four New REX ETFs Starting Wednesday, December 2, 2026",
+    "u": "https://finscans.com/news/2026/12/01/nasdaq-lists-four-new-rex-etfs-starting-wednesday-december"
+   }
+  }
+ ]
+}
