@@ -90,11 +90,11 @@
    "market": "미국",
    "date": "12/10",
    "status": "출시",
-   "name": "WisdomTree 구조화 ETF 3종 (DRTW · DRTU · DRTG)",
-   "issuer": "WisdomTree",
-   "summary": "미국 주식 코어 확정수익형(Defined Outcome), 무제약 확정수익형, 구조화 금 펀드 3종이 나스닥에 상장했어요.",
+   "name": "위즈덤트리 구조화 ETF 3종 (DRTW · DRTU · DRTG)",
+   "issuer": "위즈덤트리",
+   "summary": "미국 주식 코어 확정수익형, 무제약 확정수익형, 구조화 금 펀드 3종이 나스닥에 상장했어요.",
    "source": {
-    "t": "Nasdaq Trader · ETP2026-204 new listings (December 10, 2026)",
+    "t": "나스닥 · 12월 10일 신규 상장 ETF 안내",
     "u": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-204"
    }
   },
@@ -102,11 +102,11 @@
    "market": "미국",
    "date": "12/3~10",
    "status": "출시",
-   "name": "Roundhill Quantum Computing ETF (QC)",
-   "issuer": "Roundhill",
+   "name": "라운드힐 양자컴퓨팅 ETF (QC)",
+   "issuer": "라운드힐",
    "summary": "양자컴퓨팅 테마에 투자하는 ETF로 Cboe에 상장했어요.",
    "source": {
-    "t": "ETF Express · US ETF launches from 3rd to 10th December, 2026",
+    "t": "ETF 익스프레스 · 12월 3~10일 미국 신규 출시 ETF",
     "u": "https://etfexpress.com/2026/12/10/us-etf-launches-from-3rd-to-10th-december-2026/"
    }
   },
@@ -114,11 +114,11 @@
    "market": "미국",
    "date": "12/3~10",
    "status": "출시",
-   "name": "Vanguard US Small-Mid Cap Active ETF (VUSM)",
-   "issuer": "Vanguard",
+   "name": "뱅가드 미국 중소형 액티브 ETF (VUSM)",
+   "issuer": "뱅가드",
    "summary": "미국 중소형주에 투자하는 뱅가드의 액티브 ETF로, 보수는 0.17%로 소개됐어요.",
    "source": {
-    "t": "ETF Express · US ETF launches from 3rd to 10th December, 2026",
+    "t": "ETF 익스프레스 · 12월 3~10일 미국 신규 출시 ETF",
     "u": "https://etfexpress.com/2026/12/10/us-etf-launches-from-3rd-to-10th-december-2026/"
    }
   },
@@ -126,11 +126,11 @@
    "market": "미국",
    "date": "12/2",
    "status": "출시",
-   "name": "REX 성장·인컴 ETF 4종 (FII · AGII · CGII · NDII)",
-   "issuer": "REX Shares",
+   "name": "렉스 성장·인컴 ETF 4종 (FII · AGII · CGII · NDII)",
+   "issuer": "렉스셰어즈",
    "summary": "FANG·혁신, AI, 크립토, 나스닥100 성장·인컴 ETF 4종이 나스닥에 상장했어요. 이름으로 보면 분배형 전략이에요(추정).",
    "source": {
-    "t": "FinScans · Nasdaq Lists Four New REX ETFs Starting Wednesday, December 2, 2026",
+    "t": "파인스캔스 · 나스닥, 12월 2일부터 렉스 ETF 4종 상장",
     "u": "https://finscans.com/news/2026/12/01/nasdaq-lists-four-new-rex-etfs-starting-wednesday-december"
    }
   }
