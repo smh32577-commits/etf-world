@@ -20,7 +20,7 @@
     return { live, uni, U: universeMap };
   }
   const briefCache = {};
-  const bust = () => Math.floor(Date.now() / 600000);
+  const bust = () => `${(document.querySelector('script[src*="app.js"]')?.src.match(/[?&]v=([^&#]+)/) || [])[1] || ""}-${Math.floor(Date.now() / 600000)}`;  // 배포 버전이 바뀌면 브리핑 파일 주소도 바로 바뀜(Pages 캐시 회피)
   const getBriefFile = id => (briefCache[id] ||= fetch(`briefs/${id}.json?t=${bust()}`)
     .then(r => r.ok ? r.json() : null).catch(() => null));
   const getBrief = () => getBriefFile("latest");
