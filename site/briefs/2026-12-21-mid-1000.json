@@ -1,0 +1,168 @@
+{
+ "generatedAt": "2026-12-21T10:27:59+09:00",
+ "dataAsOf": "2026-12-21T10:19:36+09:00",
+ "session": "장중 10시",
+ "market": {
+  "headline": "코스피는 0.7% 올랐고, 현대차그룹과 미국 양자·우주 ETF가 가장 강해요",
+  "points": [
+   "10시 19분 기준 코스피는 5,186.12로 0.7%, 코스닥은 757.68로 1.4% 올랐어요. 코스피는 5,212.94(+1.2%)로 출발한 뒤 상승폭이 줄었어요.",
+   "18일 미국 증시는 사흘째 올랐어요. 나스닥이 1.9%, S&P500이 1.5% 상승했지만, 마이크론이 6.2% 내리면서 필라델피아 반도체지수는 0.1% 오르는 데 그쳤어요.",
+   "외국인은 코스피에서 12거래일 연속 팔고 있어요(9시 31분 기준 2,620억원 순매도). 기관은 1,911억원, 개인은 758억원 순매수예요.",
+   "숫자는 10시 기준이라 장중에 바뀔 수 있어요."
+  ]
+ },
+ "items": [
+  {
+   "codes": [
+    "0204D0",
+    "0241R0",
+    "466930",
+    "0190C0",
+    "091180",
+    "0155N0",
+    "445290",
+    "469070",
+    "0148J0"
+   ],
+   "title": "현대차그룹·로봇",
+   "tone": "up",
+   "summary": "KODEX 현대차로보틱스밸류체인TOP3플러스 +8.0%, SOL 자동차TOP3플러스 +6.9%, RISE 현대차고정피지컬AI +6.9%예요.",
+   "points": [
+    "현대오토에버가 14.7%, 현대차가 9.2%, 현대모비스가 8.2%, 기아가 6.4% 올랐어요. TIGER 코리아휴머노이드로봇산업은 +3.1%이고 거래대금은 441억원이에요.",
+    "기사에선 이재용 삼성전자 회장이 제네시스 GV90을 샀다는 소식에 삼성과 현대차그룹의 협력 기대가 커졌다고 전했어요.",
+    "1월 CES 2027을 앞둔 로봇·피지컬 AI 기대도 이어진 것으로 보여요(추정)."
+   ],
+   "watch": "1월 CES 2027에서 공개될 로봇 사업 내용",
+   "sources": [
+    {
+     "t": "한국경제 · 이재용 회장의 새 차 '제네시스 GV90'…현대차 주가도 '훨훨'",
+     "u": "https://www.hankyung.com/article/2026122120416"
+    },
+    {
+     "t": "스페셜타임스 · 코스피 장중 1% 안팎 상승…외국인 12거래일째 매도",
+     "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500626"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "0023B0",
+    "0023A0",
+    "498270",
+    "0020H0"
+   ],
+   "title": "미국 양자컴퓨팅",
+   "tone": "up",
+   "summary": "PLUS 미국양자컴퓨팅TOP10 +11.6%, SOL 미국양자컴퓨팅TOP10 +11.4%로 상승률 1·2위예요.",
+   "points": [
+    "우리 데이터로 리게티가 20.1%, 퀀티넘이 15.0%, 디웨이브가 12.2%, 아이온큐가 10.7% 올랐어요.",
+    "기사에선 JP모건이 2027년 7월 1일까지 일부 업무에 양자내성암호를 도입하겠다는 목표를 세운 점을 이유로 들었어요.",
+    "JP모건과 이 회사들 사이에 발표된 계약은 없다고 기사는 덧붙였어요."
+   ],
+   "watch": "기대가 실제 계약과 매출로 이어지는지",
+   "sources": [
+    {
+     "t": "Crypto Briefing · IonQ stock jumps about 11% after JPMorgan sets post-quantum encryption target",
+     "u": "https://cryptobriefing.com/ionq-stock-jumps-jpmorgan-post-quantum-encryption/"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "0167Z0",
+    "0183J0",
+    "0180V0",
+    "0181L0",
+    "0131V0"
+   ],
+   "title": "미국 우주항공",
+   "tone": "up",
+   "summary": "KODEX 미국우주항공 +9.2%, TIGER 미국우주테크 +8.9%, ACE 미국우주테크액티브 +8.6%예요.",
+   "points": [
+    "인튜이티브 머신스가 15.0%, 레드와이어가 8.3%, AST 스페이스모바일이 8.2%, 로켓랩이 5.7% 올랐어요.",
+    "기사에선 주말 스페이스X의 스타십 발사를 앞두고 우주주가 함께 올랐다고 전했어요.",
+    "다만 20일 발사는 발사대 연료 설비 누출로 중단됐어요. ETF에는 18일 미국 종가까지의 상승이 반영돼 있어요."
+   ],
+   "watch": "스타십 재시도 일정. 22일까지 못 쏘면 1월 초로 미뤄져요",
+   "sources": [
+    {
+     "t": "Yahoo Finance · Rocket Lab Soars 6% as Space Stocks Rally Into SpaceX’s Weekend Starship Launch",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-soars-6-space-220306191.html"
+    },
+    {
+     "t": "Digg · Starship Flight 16’s double-catch bid gets grounded by a pad leak",
+     "u": "https://digg.com/world-business/wzha797b"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "418670",
+    "0241D0",
+    "0279G0",
+    "0227L0",
+    "0271B0",
+    "133690",
+    "379810",
+    "381170",
+    "360750",
+    "379800"
+   ],
+   "title": "미국 AI 소프트웨어·보안·대표지수",
+   "tone": "up",
+   "summary": "TIGER 글로벌AI사이버보안 +7.3%, KODEX 미국AI에이전트액티브 +5.1%, TIGER 미국나스닥100 +2.8%예요.",
+   "points": [
+    "앤트로픽이 11.9%, 팔란티어가 5.3%, 포티넷이 7.0% 올랐어요. TIGER 미국S&P500은 +2.2%이고 거래대금은 1,311억원이에요.",
+    "보안주는 웰스파고가 2027년 전망에서 사이버보안을 고성장 분야로 꼽은 점이 이유로 나왔어요. AI 에이전트가 늘수록 지켜야 할 접근 권한도 많아진다는 설명이에요.",
+    "앤트로픽은 기업용 AI 지출 기대와 21일 나스닥100 편입을 앞둔 지수 자금 유입 기대가 이유로 꼽혔어요."
+   ],
+   "watch": "오늘 밤 나스닥100 종목 교체 후 첫 거래, 23일 미국 PCE 물가",
+   "sources": [
+    {
+     "t": "HK MoneyClub · Cybersecurity Stocks Rally as AI Agents Drive New Demand, PANW Rises 6%",
+     "u": "https://www.hkmoneyclub.com/en/2026/12/18/cybersecurity-stocks-rally-as-ai-agents-drive-new-demand-panw-rises-6/"
+    },
+    {
+     "t": "Beinsure · Anthropic (ANT) stock jumps 12.8% as market cap tops $2 tn ahead of Nasdaq-100 debut",
+     "u": "https://beinsure.com/news/anthropic-stock-jumps-as-market-value-surpasses-2tn/"
+    },
+    {
+     "t": "Reuters(WTAQ) · Stocks close higher for third day but Micron weighs on chip rally",
+     "u": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "069500",
+    "122630",
+    "396500",
+    "091160",
+    "0167A0",
+    "494310"
+   ],
+   "title": "코스피200·국내 반도체",
+   "tone": "flat",
+   "summary": "KODEX 200은 +0.8%지만 TIGER 반도체TOP10은 -0.1%로 제자리예요.",
+   "points": [
+    "SK하이닉스가 0.7% 내렸고 삼성전자는 0.3% 올랐어요. KODEX 200의 거래대금은 3,542억원으로 1위예요.",
+    "기사에선 18일 마이크론이 수요 부담을 경고하며 6.2% 내렸고, 미국 상원에서 중국의 첨단 AI 장비 접근을 막는 수출통제법안이 통과돼 불확실성이 남았다고 전했어요."
+   ],
+   "watch": "외국인이 매수로 돌아서는지",
+   "sources": [
+    {
+     "t": "스페셜타임스 · 코스피 장중 1% 안팎 상승…외국인 12거래일째 매도",
+     "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500626"
+    },
+    {
+     "t": "Reuters(WTAQ) · Stocks close higher for third day but Micron weighs on chip rally",
+     "u": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+    },
+    {
+     "t": "뉴스핌 · [개장시황] 코스피, 개인·기관 동반 '사자'에 1% 상승…5200선 회복",
+     "u": "https://www.newspim.com/news/view/20261221000176"
+    }
+   ]
+  }
+ ]
+}
