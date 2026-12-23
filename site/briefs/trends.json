@@ -1,160 +1,165 @@
 {
- "generatedAt": "2026-12-22T10:15:26+09:00",
- "dataAsOf": "2026-12-22T10:12+09:00",
- "note": "12/22 10:12 시세 기준 최근 1주·1개월 수익률",
+ "generatedAt": "2026-12-23T10:20:09+09:00",
+ "dataAsOf": "2026-12-23T10:06+09:00",
+ "note": "12/23 10:06 시세 기준 최근 1주·1개월 수익률",
  "items": [
   {
    "codes": [
-    "0142D0",
-    "491830",
-    "0102A0",
-    "485690"
+    "0098F0",
+    "433500",
+    "0091P0",
+    "0092B0",
+    "434730",
+    "487240",
+    "491820",
+    "0117V0"
    ],
-   "period": "1주",
-   "title": "미국 AI 인프라·소프트웨어, 1주 +13~18%",
+   "period": "1주 · 1개월",
+   "title": "원자력·전력설비, 1주·1개월 모두 1위 테마",
    "tone": "up",
-   "summary": "TIGER 미국AI데이터센터TOP4Plus가 1주 +17.5%로 1위, TIGER 미국AI반도체팹리스 +14.4%, TIGER 미국AI소프트웨어TOP4Plus +13.6%예요.",
+   "summary": "KODEX 원자력SMR이 1주 +17.2%로 1위, 1개월로는 KODEX AI전력핵심설비 +37.2%·HANARO 전력설비투자 +37.0%가 상위예요.",
    "points": [
-    "지난주 미국에서 AI 반도체주가 급등하며 나스닥이 하루 4.1% 오른 날이 있었어요.",
-    "테마별 1주 수익률도 AI(+6.5%)·나스닥(+6.4%)·반도체(+6.0%)가 상위권이에요. 다만 오늘 아침엔 네비우스 투자의견 하향에 데이터센터 ETF가 4.8% 내렸어요."
+    "테마별로 전력·원자력이 1주 +6.9%, 1개월 +28.5%로 가장 많이 올랐어요. 오늘 아침에도 원자력 ETF가 7%대 올랐어요.",
+    "미국 PJM 전력망 용량 경매에서 원전 16기분(16.3GW)이 모자랐다는 소식처럼, AI 데이터센터발 전력난 기사가 이어지고 있어요.",
+    "두산에너빌리티는 기관이 7거래일 연속 순매수 중이라는 보도가 나왔어요."
    ],
    "sources": [
     {
-     "t": "쿠키뉴스 · 뉴욕증시, AI 반도체주 급등에 상승 마감…나스닥 4.1%↑",
-     "u": "https://www.kukinews.com/article/view/kuk202612180013"
+     "t": "중앙이코노미뉴스 · 美 AI 데이터센터 전력난 현실화…원전 16기 규모 발전설비 부족",
+     "u": "https://www.joongangenews.com/news/articleView.html?idxno=573058"
     },
     {
-     "t": "MarketBeat · Nebius Group (NASDAQ:NBIS) Shares Down 6.3% After Analyst Downgrade",
-     "u": "https://www.marketbeat.com/instant-alerts/price-nebius-group-nasdaq-nbis-shares-down-63-after-analyst-downgrade-2026-12-21/"
+     "t": "글로벌이코노믹 · [특징주] 두산에너빌리티, AI 전력설비 기대에 '급등'.. VI 발동",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/2026122309412581244093b5d4e_1"
     }
    ]
   },
   {
    "codes": [
-    "0023A0",
-    "498270",
-    "0020H0",
-    "0123G0"
+    "0204D0",
+    "466930",
+    "138540",
+    "0190C0",
+    "367770"
    ],
-   "period": "1주 · 1개월",
-   "title": "미국 양자컴퓨팅·SMR, 상위권 유지",
+   "period": "1주",
+   "title": "현대차그룹·로봇, 1주 +11~15%",
    "tone": "up",
-   "summary": "SOL 미국양자컴퓨팅TOP10이 1주 +16.9%로 2위, 1개월 +37.1%로 3위예요. TIGER 미국AI전력SMR도 1주 +14.7%예요.",
+   "summary": "KODEX 현대차로보틱스밸류체인TOP3플러스 +15.2%, SOL 자동차TOP3플러스 +14.3%, TIGER 현대차그룹플러스 +14.0%예요.",
    "points": [
-    "JP모건이 포스트 양자 암호 관련 목표를 제시한 뒤 아이온큐가 11% 안팎 올랐다는 기사가 있어요.",
-    "SMR 쪽은 오클로가 연료 협약 확대로 8% 오르는 등 개별 재료가 이어졌어요. 테마 '전력·원자력'은 1주 +6.9%, 1개월 +18.4%예요."
+    "21일 현대차가 15.2% 오른 31만4,000원에 마감했고 현대모비스(+8.5%)·기아(+7.2%)도 크게 올랐어요.",
+    "기사에선 보스턴다이나믹스 휴머노이드 '아틀라스'의 물류 확대 전략과 1월 CES 2027 공개 예정 소식, 삼성과의 협력 기대를 이유로 들었어요."
    ],
    "sources": [
     {
-     "t": "Crypto Briefing · IonQ stock jumps about 11% after JPMorgan sets post-quantum encryption target",
-     "u": "https://cryptobriefing.com/ionq-stock-jumps-jpmorgan-post-quantum-encryption/"
-    },
-    {
-     "t": "GuruFocus · Oklo (OKLO) Expands Lightbridge Fuel Pact; Shares Jump 8%",
-     "u": "https://www.gurufocus.com/news/9264808/oklo-oklo-expands-lightbridge-fuel-pact-shares-jump-8"
+     "t": "엠에스투데이 · 현대차 15% 급등…로봇·삼성 협력 기대에 31만원 돌파",
+     "u": "https://www.mstoday.co.kr/news/articleView.html?idxno=200868"
     }
    ]
   },
   {
    "codes": [
     "0207G0",
+    "0023A0",
     "421320",
-    "0167Z0",
-    "0000J0"
-   ],
-   "period": "1주 · 1개월",
-   "title": "우주·방산, 1개월 테마 1위",
-   "tone": "up",
-   "summary": "SOL 우주항공밸류체인이 1개월 +45.0%로 1위, PLUS 우주항공 +37.8%, PLUS 한화그룹주 +25.7%예요. 방산·우주 테마는 1주(+8.0%)·1개월(+18.9%) 모두 1위예요.",
-   "points": [
-    "K-우주항공 ETF가 한 달 새 크게 뛰었다는 기사가 이달 초부터 나왔어요. KODEX 미국우주항공도 1주 +12.3%예요.",
-    "오늘은 국방비 증액 방침과 수주 기대로 국내 방산 ETF가 5%대 올라 흐름이 이어졌어요."
-   ],
-   "sources": [
-    {
-     "t": "뉴스웨이 · 한 달 새 39% 뛴 K-우주항공 ETF···해외 스페이스X 테마는 '시들'",
-     "u": "https://www.newsway.co.kr/news/view?ud=2026121116005968704"
-    },
-    {
-     "t": "뉴스웍스 · [특징주] 방산株, 수주 확대·국방비 증액 기대에 동반 '강세'",
-     "u": "https://www.newsworks.co.kr/news/articleView.html?idxno=907630"
-    }
-   ]
-  },
-  {
-   "codes": [
     "0271B0",
-    "0241D0",
-    "418670",
-    "487240"
+    "0241D0"
    ],
    "period": "1개월",
-   "title": "글로벌 LLM·AI 에이전트·전력기기, 1개월 +25~34%",
+   "title": "우주·양자·LLM, 1개월 +31~42%지만 오늘은 조정",
    "tone": "up",
-   "summary": "TIGER 글로벌LLM액티브 +33.5%, KODEX 미국AI에이전트액티브 +27.8%, TIGER 글로벌AI사이버보안 +27.6%, KODEX AI전력핵심설비 +25.4%예요.",
+   "summary": "SOL 우주항공밸류체인 1개월 +42.2%, SOL 미국양자컴퓨팅TOP10 +37.8%, TIGER 글로벌LLM액티브 +36.6%예요.",
    "points": [
-    "LLM·에이전트 ETF는 앤트로픽이 편입 상위 종목이라 앤트로픽 주가 영향을 크게 받아요. 오늘 우리 데이터로 앤트로픽은 5.7% 내렸어요.",
-    "국내 전력기기 ETF에는 이달 초부터 자금이 몰렸다는 기사가 있어요."
+    "아이온큐는 최근 한 달 약 60% 올랐다는 보도가 있을 만큼 양자주 랠리가 컸어요.",
+    "다만 22일 미국장에서 반도체 수출통제 충격이 변동성 큰 성장주로 번져 우주·양자주가 8~10% 빠졌고, 오늘 관련 ETF도 3~4% 내렸어요."
    ],
    "sources": [
     {
-     "t": "한국경제 · 전력기기 ETF 급등…파킹형 상품에 뭉칫돈",
-     "u": "https://www.hankyung.com/article/2026120624111"
+     "t": "24/7 Wall St. · IonQ Sinks 9% After Registering 3.45 Million Shares for Resale as Chip Curbs Weigh on Tech Stocks",
+     "u": "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/"
+    },
+    {
+     "t": "24/7 Wall St. · Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide",
+     "u": "https://247wallst.com/investing/2026/12/22/rocket-lab-is-down-8-today-and-19-this-year-as-space-stocks-slide-what-will-it-take-to-get-rklb-stock-back-to-70/"
     }
    ]
   },
   {
    "codes": [
-    "228790",
-    "0008T0",
-    "0148J0",
-    "0209D0",
-    "422420",
-    "469170",
-    "228800",
-    "139280",
-    "0162L0",
-    "364960"
+    "140700"
    ],
    "period": "1주",
-   "title": "화장품·로봇·2차전지, 1주 -3~-6%",
-   "tone": "down",
-   "summary": "TIGER 화장품 -6.5%, TIGER 코리아휴머노이드로봇산업 -6.0%, SOL 화장품TOP3플러스 -6.0%, KODEX 전고체배터리ESS TOP2플러스 -5.0%예요.",
+   "title": "보험, 배당 규제 완화 기대에 1주 +11.5%",
+   "tone": "up",
+   "summary": "KODEX 보험이 1주 +11.5%로 국내 업종 ETF 중 상위권이에요.",
    "points": [
-    "휴머노이드 로봇 ETF는 1개월 상승폭이 컸던 만큼 1주 기준으로는 숨 고르기예요. 로봇 테마는 1개월 +11.9%예요.",
-    "화장품·2차전지는 반도체·AI로 매수세가 몰린 사이 소외된 것으로 보여요(추정)."
-   ],
-   "sources": []
-  },
-  {
-   "codes": [
-    "091170",
-    "466940",
-    "484880",
-    "429000",
-    "490600",
-    "464930",
-    "160580",
-    "446770",
-    "453950",
-    "228800"
-   ],
-   "period": "1개월",
-   "title": "은행·미국 배당·구리, 1개월 -2~-5%",
-   "tone": "down",
-   "summary": "KODEX 은행이 1개월 -5.4%로 하위 1위, TIGER 은행고배당플러스TOP10 -4.3%, TIGER 구리실물 -3.1%예요.",
-   "points": [
-    "은행주가 한 주 새 크게 빠졌고, 4대 은행 해킹 피해로 금융위가 오늘(22일) 5대 금융지주를 소집한다는 기사가 있어요.",
-    "미국 배당·커버드콜 ETF는 기술주 쏠림 속에 상대적으로 약했어요(추정)."
+    "금융당국이 배당을 막아 온 해약환급금준비금 제도 개선을 추진하면서 보험사 배당 확대 기대가 커졌어요.",
+    "가이드라인 발표 전까지 변동성이 이어질 수 있고, 기대 수준으로 확정되면 재료가 약해질 수 있다는 분석도 있어요."
    ],
    "sources": [
     {
-     "t": "머니투데이(서플) · '한주간 15% 빠진 은행주'…",
-     "u": "https://supple.kr/news/cmxpsj7yt4b0xd36i34ryk56o"
+     "t": "이투데이 · [특징주] 규제 완화 기대에 손해보험주 연일 상승⋯한화손보 5%↑",
+     "u": "https://www.etoday.co.kr/news/view/2664383"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "0162L0",
+    "396520",
+    "0209D0",
+    "0005D0",
+    "422420",
+    "305720"
+   ],
+   "period": "1주",
+   "title": "중국 반도체·2차전지, 1주 하위권",
+   "tone": "down",
+   "summary": "KODEX 차이나AI반도체TOP10 -6.9%, KODEX 전고체배터리ESS TOP2플러스 -6.6%, TIGER 차이나반도체FACTSET -6.5%예요.",
+   "points": [
+    "미국 하원이 수출통제 강화법을 통과시키자 중국 당국이 CXMT·YMTC에 장비·부품 재고를 보고하게 했고, CXMT 주가는 22일 장중 5% 넘게 빠졌어요.",
+    "2차전지 테마는 1주 -3.0%예요. 삼성SDI는 헝가리 공장 증설 건물 사용승인 절차가 멈췄다는 소식에 22일 6% 넘게 내렸어요."
+   ],
+   "sources": [
+    {
+     "t": "뉴스핌 · 美 반도체 규제에 中 당국, CXMT·YMTC 불러 핵심 장비 부품 점검",
+     "u": "https://www.newspim.com/news/view/20261222001012"
     },
     {
-     "t": "뉴데일리 · 4대 은행 모두 해킹 피해 … 금융위, 22일 5대 금융지주 소집",
-     "u": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850043.html"
+     "t": "톱스타뉴스 · 삼성SDI 주가 6% 급락…헝가리 공장 사용승인 절차 정지·공매도 잔고 반등",
+     "u": "https://www.topstarnews.net/news/articleView.html?idxno=16306979"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "0022T0",
+    "411060",
+    "0172V0",
+    "0066W0",
+    "228800",
+    "453640",
+    "228790",
+    "429000",
+    "490600",
+    "453870",
+    "453810",
+    "479730",
+    "091170",
+    "489030"
+   ],
+   "period": "1주 · 1개월",
+   "title": "금·은 약세, 방어주·인도는 1개월 소폭 하락",
+   "tone": "down",
+   "summary": "ACE KRX금현물 1주 -3.3%, 1Q 은액티브 -3.3%예요. 1개월로는 TIGER 여행레저 -7.2%, KODEX 미국S&P500헬스케어 -3.5%가 하위예요.",
+   "points": [
+    "금값은 연준이 1월 금리를 올릴 확률이 80%대로 반영되고 달러가 강해지면서 눌렸어요.",
+    "1개월 하위는 여행·화장품·헬스케어·배당귀족·인도·은행처럼 대부분 -2~-7% 안쪽이에요. AI·전력 쪽으로 돈이 몰리며 상대적으로 소외된 것으로 보여요(추정)."
+   ],
+   "sources": [
+    {
+     "t": "글로벌이코노믹 · 국제 금값, 하루 만에 하락…美 1월 금리 인상 확률 82%",
+     "u": "https://www.g-enews.com/article/World/2026/12/2026121617081117889a1f309431_1"
     }
    ]
   }
