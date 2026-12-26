@@ -1,0 +1,58 @@
+{
+ "generatedAt": "2026-12-21T10:27:59+09:00",
+ "week": "12/21 주",
+ "dataAsOf": "2026-12-21T10:19:36+09:00",
+ "note": "12/21 10:19 시세와 1주·1개월 흐름, 이번 주 기사 재료로 골랐어요. 매수·매도 권유가 아니에요.",
+ "picks": [
+  {
+   "market": "한국",
+   "code": "0190C0",
+   "title": "현대차그룹 강세와 CES 2027 기대로 1개월 +33%",
+   "summary": "현대차를 중심으로 현대모비스·기아·현대오토에버·레인보우로보틱스 등 국내 피지컬 AI 기업 15곳에 투자하는 ETF예요.",
+   "points": [
+    "우리 데이터로 10시 기준 1개월 +32.8%, 오늘 +6.9%이고 시가총액은 약 4,180억원이에요.",
+    "기사에선 삼성과 현대차그룹의 협력 기대가 커지며 현대차·현대모비스·현대오토에버가 함께 올랐다고 전했어요.",
+    "1월 CES 2027을 앞두고 현대모비스의 로봇·피지컬 AI 사업 기대도 재료로 꼽혔어요."
+   ],
+   "watch": "현대차그룹 4개 종목 비중이 약 60%로 쏠려 있어요. 18일 기준 6개월 수익률은 -43.4%로 변동이 컸던 만큼, 단기 급등 뒤 되돌림과 CES 발표 내용을 확인하세요.",
+   "p0": 7325,
+   "sources": [
+    {
+     "t": "한국경제 · 이재용 회장의 새 차 '제네시스 GV90'…현대차 주가도 '훨훨'",
+     "u": "https://www.hankyung.com/article/2026122120416"
+    },
+    {
+     "t": "스톡티브이 · 현대모비스, 'CES 2027' 앞두고 로봇 및 피지컬 AI 기대감에 9%대 급등",
+     "u": "https://www.stocktv.co.kr/news/articleView.html?idxno=9764"
+    }
+   ]
+  },
+  {
+   "market": "미국",
+   "code": "133690",
+   "title": "미국 증시 사흘 연속 상승, 이번 주 종목 교체와 PCE 물가",
+   "summary": "나스닥100 지수를 따라 애플·엔비디아·마이크로소프트 등 나스닥 상장 대형주 100여 곳에 투자하는 ETF예요.",
+   "points": [
+    "오늘 10시 기준 +2.8%이고 거래대금은 982억원, 시가총액은 약 11조 7,800억원이에요. 나스닥 테마 평균은 1주 +7.6%예요.",
+    "21일 미국 개장 전 나스닥100 정기 종목 교체가 적용돼요. 앤트로픽·GM·힐튼 등 5곳이 들어오고 코어위브 등 5곳이 빠져요.",
+    "23일 11월 근원 PCE 물가가 나와요. 로이터 조사에선 전년 대비 3.3% 상승이 예상돼요."
+   ],
+   "watch": "물가가 예상보다 높으면 추가 금리 인상 우려가 커질 수 있어요. 25일 성탄절 휴장으로 거래가 얇아 변동폭이 커질 수 있고, AI 투자 수익성 논란도 남아 있어요.",
+   "p0": 165190,
+   "sources": [
+    {
+     "t": "글로벌이코노믹 · [뉴욕증시 주간전망] 연말 '산타 랠리' 올까…23일 PCE 물가 발표에 촉각",
+     "u": "https://www.g-enews.com/article/World/2026/12/202612210653231631e250e8e188_1"
+    },
+    {
+     "t": "Stock Titan · Anthropic, GM and Hilton Join the Nasdaq-100 in the December 2026 Reconstitution",
+     "u": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+    },
+    {
+     "t": "Reuters(WTAQ) · Stocks close higher for third day but Micron weighs on chip rally",
+     "u": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+    }
+   ]
+  }
+ ]
+}
