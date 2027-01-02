@@ -1,0 +1,138 @@
+{
+ "generatedAt": "2026-12-14T14:50:24+09:00",
+ "note": "운용사·거래소 발표 기사 기준. 일정은 바뀔 수 있어요.",
+ "items": [
+  {
+   "market": "국내",
+   "date": "12/15",
+   "status": "상장 예정",
+   "name": "SOL 미국AI광통신TOP2플러스",
+   "issuer": "신한자산운용",
+   "summary": "미국 상장 광통신 기업 10종목에 투자하는 패시브 ETF로, 환헤지를 하지 않아요.",
+   "source": {
+    "t": "코리아리포트 · 코스피·회사채·AI 광통신 ETF 4종, 15일 상장",
+    "u": "https://www.koreareport.co.kr/news/articleView.html?idxno=55856"
+   }
+  },
+  {
+   "market": "국내",
+   "date": "12/15",
+   "status": "상장 예정",
+   "name": "RISE 200커버드콜액티브",
+   "issuer": "KB자산운용",
+   "summary": "코스피200 종목 중 수익률이 기대되는 종목 비중을 늘리고, 시장 추세·변동성에 따라 콜옵션 매도 비중을 조절해요.",
+   "source": {
+    "t": "코리아리포트 · 코스피·회사채·AI 광통신 ETF 4종, 15일 상장",
+    "u": "https://www.koreareport.co.kr/news/articleView.html?idxno=55856"
+   }
+  },
+  {
+   "market": "국내",
+   "date": "12/15",
+   "status": "상장 예정",
+   "name": "더제이 코스피액티브",
+   "issuer": "더제이자산운용",
+   "summary": "코스피 종목 중 실적 성장이 기대되는 종목 비중을 높여 코스피보다 높은 수익을 노리는 액티브 ETF예요.",
+   "source": {
+    "t": "코리아리포트 · 코스피·회사채·AI 광통신 ETF 4종, 15일 상장",
+    "u": "https://www.koreareport.co.kr/news/articleView.html?idxno=55856"
+   }
+  },
+  {
+   "market": "국내",
+   "date": "12/15",
+   "status": "상장 예정",
+   "name": "KODEX 29-12 회사채(AA-이상)액티브",
+   "issuer": "삼성자산운용",
+   "summary": "2029년 12월 만기까지 AA- 이상 회사채를 담는 만기형 ETF예요. 12/11 기준 만기 기대수익률은 연 4.18%, 총보수는 0.09%예요.",
+   "source": {
+    "t": "뉴스핌 · 삼성자산운용, 'AA-' 이상 회사채 투자 ETF 15일 상장",
+    "u": "https://www.newspim.com/news/view/20261214000269"
+   }
+  },
+  {
+   "market": "국내",
+   "date": "12월",
+   "status": "상장 예정",
+   "name": "SKY 미국코어반도체액티브",
+   "issuer": "유리자산운용",
+   "summary": "유리자산운용이 약 15년 만에 내는 ETF로, 미국 반도체주에 액티브하게 투자해요. 정확한 상장일은 아직 나오지 않았어요.",
+   "source": {
+    "t": "비즈워치 · [단독]ETF 접으려던 유리자산운용, 15년 만에 신상품",
+    "u": "https://news.bizwatch.co.kr/article/market/2026/11/26/0019"
+   }
+  },
+  {
+   "market": "국내",
+   "date": "12/8",
+   "status": "상장",
+   "name": "SOL 마이크론커버드콜채권혼합",
+   "issuer": "신한자산운용",
+   "summary": "마이크론 30%와 국내 단기 우량채 70%를 담고, 마이크론 일부에 콜옵션을 팔아 매월 분배해요. 첫 분배금은 12월 16일에 지급될 예정이에요.",
+   "source": {
+    "t": "헤럴드경제 · SOL 마이크론커버드콜채권혼합 ETF 상장",
+    "u": "https://biz.heraldcorp.com/article/10962275"
+   }
+  },
+  {
+   "market": "국내",
+   "date": "12/1",
+   "status": "상장",
+   "name": "TIGER 미국3개지수액티브 외 2종",
+   "issuer": "미래에셋·한국투자신탁·IBK",
+   "summary": "S&P500·나스닥100·미국배당다우존스 ETF에 나눠 담는 TIGER 미국3개지수액티브, ACE 미국AI TOP6 Plus, IBK K-AI반도체코어테크TOP3채권혼합50이 함께 상장했어요.",
+   "source": {
+    "t": "뉴스핌 · 한국거래소, AI 반도체·미국 대표지수 투자 ETF 3종 상장",
+    "u": "https://www.newspim.com/news/view/20261127001183"
+   }
+  },
+  {
+   "market": "미국",
+   "date": "12/10",
+   "status": "출시",
+   "name": "위즈덤트리 구조화 ETF 3종 (DRTW · DRTU · DRTG)",
+   "issuer": "위즈덤트리",
+   "summary": "미국 주식 코어 확정수익형, 무제약 확정수익형, 구조화 금 펀드 3종이 나스닥에 상장했어요.",
+   "source": {
+    "t": "나스닥 · 12월 10일 신규 상장 ETF 안내",
+    "u": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-204"
+   }
+  },
+  {
+   "market": "미국",
+   "date": "12/3~10",
+   "status": "출시",
+   "name": "라운드힐 양자컴퓨팅 ETF (QC)",
+   "issuer": "라운드힐",
+   "summary": "양자컴퓨팅 테마에 투자하는 ETF로 Cboe에 상장했어요.",
+   "source": {
+    "t": "ETF 익스프레스 · 12월 3~10일 미국 신규 출시 ETF",
+    "u": "https://etfexpress.com/2026/12/10/us-etf-launches-from-3rd-to-10th-december-2026/"
+   }
+  },
+  {
+   "market": "미국",
+   "date": "12/3~10",
+   "status": "출시",
+   "name": "뱅가드 미국 중소형 액티브 ETF (VUSM)",
+   "issuer": "뱅가드",
+   "summary": "미국 중소형주에 투자하는 뱅가드의 액티브 ETF로, 보수는 0.17%로 소개됐어요.",
+   "source": {
+    "t": "ETF 익스프레스 · 12월 3~10일 미국 신규 출시 ETF",
+    "u": "https://etfexpress.com/2026/12/10/us-etf-launches-from-3rd-to-10th-december-2026/"
+   }
+  },
+  {
+   "market": "미국",
+   "date": "12/2",
+   "status": "출시",
+   "name": "렉스 성장·인컴 ETF 4종 (FII · AGII · CGII · NDII)",
+   "issuer": "렉스셰어즈",
+   "summary": "FANG·혁신, AI, 크립토, 나스닥100 성장·인컴 ETF 4종이 나스닥에 상장했어요. 이름으로 보면 분배형 전략이에요(추정).",
+   "source": {
+    "t": "파인스캔스 · 나스닥, 12월 2일부터 렉스 ETF 4종 상장",
+    "u": "https://finscans.com/news/2026/12/01/nasdaq-lists-four-new-rex-etfs-starting-wednesday-december"
+   }
+  }
+ ]
+}

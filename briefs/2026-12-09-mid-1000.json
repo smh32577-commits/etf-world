@@ -1,0 +1,135 @@
+{
+ "generatedAt": "2026-12-09T10:35:00+09:00",
+ "dataAsOf": "2026-12-09T10:13:00+09:00",
+ "session": "장중 10시",
+ "market": {
+  "headline": "FOMC·엔비디아·브로드컴 '슈퍼위크' 경계에 반도체 ETF 약세, 현대차그룹·보안 ETF는 강세",
+  "points": [
+   "우리 데이터로 10:13 기준 코스피 5,261.80(-1.25%), 코스닥 722.67(-0.94%)예요. 숫자는 10시 기준이라 장중에 바뀔 수 있어요.",
+   "기사에선 코스피가 1.63% 내린 5,241로 출발했다고 전했어요. 한국시간 10일 새벽 FOMC 결과, 엔비디아 분기보고서 제출, 브로드컴 실적을 앞둔 경계감과 외국인 순매도가 원인으로 꼽혔어요.",
+   "간밤(8일) 미국은 소프트웨어·보안주 반등으로 나스닥 +0.84%, S&P 500 +0.48%로 올랐지만 필라델피아 반도체지수는 -0.65%였어요(지수는 우리 데이터).",
+   "원/달러 환율은 1,320.1원(+0.01%)이에요. 거래대금 1위는 KODEX 인버스(약 3,694억원, +1.61%), 2위는 KODEX 200(약 3,279억원, -1.42%)이에요."
+  ]
+ },
+ "items": [
+  {
+   "codes": [
+    "0204D0",
+    "091180",
+    "0190C0",
+    "466930",
+    "138540",
+    "140710",
+    "0155N0",
+    "0148J0",
+    "0177X0"
+   ],
+   "title": "현대차그룹·자동차·휴머노이드 ETF",
+   "tone": "up",
+   "summary": "현대모비스가 9% 오르며 현대차그룹·자동차 ETF와 현대차그룹 비중이 큰 휴머노이드 ETF가 2~4% 올랐어요.",
+   "points": [
+    "우리 데이터로 KODEX 현대차로보틱스밸류체인TOP3플러스 +3.88%, KODEX 자동차 +3.10%, RISE 현대차고정피지컬AI +2.88%, TIGER 현대차그룹플러스 +1.94%예요. 현대모비스 +9.0%, 현대오토에버 +5.4%, 현대글로비스 +4.4%가 끌었어요.",
+    "기사에선 개정 조특법으로 전기차가 국내생산세액공제 대상에 들어간 점과 '더 뉴 싼타페' 공개를 강세 이유로 들었어요. 증권사는 현대모비스 전동화 부품 적자 축소, 보스턴다이나믹스 투자 유치를 재료로 꼽았어요.",
+    "TIGER 코리아휴머노이드로봇산업(+2.39%)은 거래대금 약 591억원으로 테마형 중 가장 많이 거래됐어요."
+   ],
+   "watch": "현대모비스 상승폭 유지 여부, 환율이 내년 실적에 줄 영향",
+   "sources": [
+    {
+     "t": "브릿지경제 · [특징주] 전기차 세액공제·신차 기대감에 현대차그룹주 강세",
+     "u": "https://www.viva100.com/article/20261209500294"
+    },
+    {
+     "t": "파이낸셜뉴스 · 반도체에 눌린 코스피…현대차그룹주로 번진 매수세 [종목 NOW]",
+     "u": "https://www.fnnews.com/news/202612090955011059"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "418670",
+    "481180"
+   ],
+   "title": "글로벌 사이버보안·미국 AI소프트웨어 ETF",
+   "tone": "up",
+   "summary": "간밤 미국 보안·소프트웨어주가 크게 반등해 관련 ETF가 2~3% 올랐어요.",
+   "points": [
+    "우리 데이터로 TIGER 글로벌AI사이버보안 +3.19%(거래대금 약 100억원), SOL 미국AI소프트웨어 +2.38%예요. 포티넷 +9.5%, 넷스코프 +7.2%, 옥타 +5.9%가 끌었어요.",
+    "기사에선 AI 관련 보안 위험과 미국 국가안보국(NSA) 경고가 부각되며 포티넷이 10% 가까이, 크라우드스트라이크가 5% 올랐다고 전했어요."
+   ],
+   "watch": "보안주 반등이 이어지는지, FOMC 뒤 성장주 흐름",
+   "sources": [
+    {
+     "t": "TLDR Daily News · Stocks Rebound as Cybersecurity Shares Surge Ahead of Fed Rate Decision",
+     "u": "https://tldrdailynews.com/news/business/markets/stocks-rebound-as-cybersecurity-shares-surge-ahead-of-fed-rate-decision-jsw20rlss4"
+    },
+    {
+     "t": "Xinhua · U.S. stocks end higher as tech shares recover ahead of Fed decision",
+     "u": "https://english.news.cn/20261209/644ae0dfbd1b4bfca9d64672ea42c93d/c.html"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "396500",
+    "091160",
+    "0167A0",
+    "395160",
+    "0246X0",
+    "381180",
+    "0238F0",
+    "0181B0"
+   ],
+   "title": "국내 반도체·메모리 ETF",
+   "tone": "down",
+   "summary": "삼성전자·SK하이닉스가 2%대 내리고 메모리 가격 고점 우려가 이어져 반도체 ETF가 2~4% 내렸어요.",
+   "points": [
+    "우리 데이터로 TIGER 반도체TOP10 -2.58%, KODEX 반도체 -2.39%, SOL AI반도체TOP2플러스 -2.85%, SOL 글로벌DRAM반도체플러스 -3.98%예요. 삼성전자·SK하이닉스 각 -2.6%, SK스퀘어 -4.3%예요.",
+    "기사에선 번스타인이 낸드·D램 가격이 6~12개월 안에 정점을 찍을 수 있다며 마이크론 의견을 낮춘 뒤 반도체 고점 우려가 다시 커졌다고 전했어요. 마이크론 -2.9%도 미국 메모리 ETF를 눌렀어요(우리 데이터).",
+    "반면 JP모간은 국내 메모리 주문잔고에 변화가 없다고 봤다는 보도도 있어요."
+   ],
+   "watch": "브로드컴 실적, 엔비디아 분기보고서 제출, 외국인 반도체 순매도 규모",
+   "sources": [
+    {
+     "t": "글로벌이코노믹 · 코스피, '슈퍼위크' 경계심리에 약세…1.6% 내린 5200선 출발",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/202612090909383881923c501012_1"
+    },
+    {
+     "t": "GuruFocus · Bernstein Downgrades Micron (MU) on Memory Price Peak Concerns",
+     "u": "https://www.gurufocus.com/news/9242544/bernstein-downgrades-micron-mu-on-memory-price-peak-concerns"
+    },
+    {
+     "t": "뉴스핌 · [AI MY 증시전망] 美 증시 반등에도 코스피 'FOMC 경계령'",
+     "u": "https://www.newspim.com/news/view/20261209000052"
+    }
+   ]
+  },
+  {
+   "codes": [
+    "0173Y0",
+    "0225V0",
+    "0142D0",
+    "0151S0",
+    "483320",
+    "0256C0"
+   ],
+   "title": "미국 AI반도체·광통신·데이터센터 ETF",
+   "tone": "down",
+   "summary": "간밤 AMD·마이크론·코히런트 등이 내리면서 미국 AI반도체·광통신 ETF가 3~6% 내렸어요.",
+   "points": [
+    "우리 데이터로 KODEX 미국AI광통신네트워크 -5.94%, KODEX 미국CPU반도체TOP10 -4.70%, TIGER 미국AI데이터센터TOP4Plus -3.92%, KODEX 미국AI반도체TOP3플러스 -3.79%예요. 코히런트 -4.9%, AMD -2.8%, 시에나 -2.6%예요.",
+    "광통신주는 지난주 오픈AI 매출 부진 보도 뒤 데이터센터 투자 둔화 우려로 약세가 이어지는 흐름이에요(추정). 엔비디아는 4거래일 하락 뒤 보합권에서 분기보고서 제출 기한을 앞두고 있어요."
+   ],
+   "watch": "엔비디아 분기보고서 제출(9일 기한), 브로드컴 실적",
+   "sources": [
+    {
+     "t": "Xinhua · U.S. stocks end higher as tech shares recover ahead of Fed decision",
+     "u": "https://english.news.cn/20261209/644ae0dfbd1b4bfca9d64672ea42c93d/c.html"
+    },
+    {
+     "t": "TIKR · Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics",
+     "u": "https://www.tikr.com/blog/coherent-sinks-7-astera-labs-down-7-as-openai-revenue-shortfall-report-hits-ai-optics"
+    }
+   ]
+  }
+ ]
+}
